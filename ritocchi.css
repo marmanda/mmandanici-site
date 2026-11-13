@@ -1,0 +1,403 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;500&display=swap");
+
+/* =====================================================================
+   RITOCCHI - mmandanici.it
+   Da caricare DOPO il CSS originale (style.css).
+   Per tornare indietro basta togliere la riga <link> di questo file.
+
+   INDICE
+    1. Colori
+    2. Base e tipografia
+    3. Struttura della pagina e linee separatrici
+    4. Intestazione e pentagramma
+    5. Menu
+    6. Fascia con immagine (hero)
+    7. Home - intro (titolo + link)
+    8. Home - libri
+    9. Home - striscia TeAch Music
+   10. Home - tre schede
+   11. Bottone
+   12. Tabelle
+   13. Piè di pagina
+   14. Mobile (tutte le regole per schermi stretti)
+===================================================================== */
+
+
+/* =====================================================================
+   1. COLORI  (cambiali qui e cambiano in tutto il sito)
+===================================================================== */
+
+:root {
+    --inchiostro: #25282b;   /* testo e titoli */
+    --secondario: #5d6469;   /* menu, piè di pagina */
+    --accento:    #1d5c63;   /* link, voce attiva, bottone */
+    --linea:      #cfd3d5;   /* linee, pentagramma, bordi */
+    --tenue:      #f4f5f5;   /* sfondi leggeri */
+}
+
+
+/* =====================================================================
+   2. BASE E TIPOGRAFIA
+===================================================================== */
+
+body {
+    font-family: "IBM Plex Sans", "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: var(--inchiostro);
+    background-color: #ffffff;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Fraunces", Georgia, "Times New Roman", serif;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--inchiostro);
+}
+
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.25rem; margin-bottom: 0.6rem; }
+h3 { font-size: 1rem; }
+
+p {
+    font-size: 0.875rem;
+    color: var(--inchiostro);
+    max-width: 75ch;
+}
+
+.container a {
+    color: var(--accento);
+    text-underline-offset: 3px;
+}
+
+
+/* =====================================================================
+   3. STRUTTURA DELLA PAGINA E LINEE SEPARATRICI
+===================================================================== */
+
+/* Distanza tra un blocco e il successivo (era 40px) */
+.container {
+    gap: 24px;
+}
+
+/* Linea semplice tra le sezioni: <hr> */
+hr {
+    margin: 0;
+    border: none;
+    border-top: 1px solid var(--linea);
+}
+
+/* Linea a pentagramma: <hr class="pentagramma"> */
+hr.pentagramma {
+    height: 25px;
+    border: none;
+    background-image: linear-gradient(to bottom, var(--linea) 1px, transparent 1px);
+    background-size: 100% 6px;
+}
+
+
+/* =====================================================================
+   4. INTESTAZIONE E PENTAGRAMMA
+===================================================================== */
+
+header {
+    background: #ffffff;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+/* Il nome in alto a sinistra */
+.logo a {
+    display: block;
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--inchiostro);
+    text-decoration: none;
+}
+
+/* Le cinque linee sotto l'intestazione */
+header::after {
+    content: "";
+    display: block;
+    height: 25px;
+    margin-top: 6px;
+    background-image: linear-gradient(to bottom, var(--linea) 1px, transparent 1px);
+    background-size: 100% 6px;
+}
+
+
+/* =====================================================================
+   5. MENU
+===================================================================== */
+
+.nav a {
+    padding: 6px 0;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--secondario);
+    border-bottom: 2px solid transparent;
+}
+
+.nav a:hover {
+    color: var(--inchiostro);
+}
+
+/* Voce della pagina in cui ci si trova */
+.nav a.active {
+    color: var(--accento);
+    border-bottom-color: var(--accento);
+}
+
+/* Sottomenu */
+.nav .dropdown-content a {
+    padding: 9px 15px;
+    font-weight: 400;
+    color: var(--inchiostro);
+    border-bottom: none;
+}
+
+
+/* =====================================================================
+   6. FASCIA CON IMMAGINE (hero)
+===================================================================== */
+
+.hero img {
+    height: 80px;
+}
+
+
+/* =====================================================================
+   7. HOME - INTRO (titolo a sinistra, link a destra)
+===================================================================== */
+
+.intro {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.intro-titolo,
+.intro-link {
+    width: 50%;
+}
+
+.intro-link p:first-child {
+    margin-top: 0;
+}
+
+
+/* =====================================================================
+   8. HOME - LIBRI (testo + due copertine sulla stessa riga)
+===================================================================== */
+
+.libri {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.libri-testo {
+    flex: 1;
+}
+
+.libro {
+    flex: none;
+    margin: 0;
+}
+
+/* Stessa altezza per le due copertine (cambia 240px per ingrandire/ridurre) */
+.libro img {
+    display: block;
+    height: 240px;
+    width: auto;
+}
+
+.libro figcaption {
+    margin-top: 8px;
+    font-size: 0.8rem;
+}
+
+
+/* =====================================================================
+   9. HOME - STRISCIA TEACH MUSIC (logo a sinistra, testo a destra)
+===================================================================== */
+
+.project {
+    align-items: center;
+    gap: 28px;
+    /* Per uno sfondo leggero, togli i commenti alle due righe seguenti:*/
+    background: var(--tenue);
+    padding: 16px 24px; */
+}
+
+.left-col {
+    width: 22%;
+    margin-top: 0;
+    text-align: center;
+}
+
+.left-col img {
+    display: block;
+    width: 100%;
+    max-width: 150px;   /* dimensione del logo */
+    height: auto;
+    margin: 0 auto;
+}
+
+.right-col {
+    width: 78%;
+}
+
+.right-col h3,
+.right-col p {
+    margin-top: 0;
+}
+
+.right-col p {
+    margin-top: 6px;
+}
+
+
+/* =====================================================================
+   10. HOME - TRE SCHEDE (immagine, titolo, testo, bottone)
+===================================================================== */
+
+.tre-colonne {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    width: 100%;
+}
+
+.scheda img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.scheda h3 {
+    margin-top: 14px;
+}
+
+.scheda p {
+    margin-top: 6px;
+}
+
+
+/* =====================================================================
+   11. BOTTONE  (<a href="..." class="bottone">)
+===================================================================== */
+
+.container a.bottone {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 18px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--accento);
+    text-decoration: none;
+    border: 1px solid var(--accento);
+    border-radius: 3px;
+}
+
+.container a.bottone:hover {
+    background-color: var(--accento);
+    color: #ffffff;
+}
+
+/* Due o più bottoni affiancati e centrati: <div class="bottoni"> */
+.container .bottoni {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.container .bottoni a.bottone {
+    flex: none;
+    margin-top: 0;
+    min-width: 200px;
+    text-align: center;
+}
+
+
+/* =====================================================================
+   12. TABELLE
+===================================================================== */
+
+.tool-table {
+    font-size: 0.825rem;
+}
+
+
+/* =====================================================================
+   13. PIÈ DI PAGINA
+===================================================================== */
+
+footer {
+    background: var(--tenue);
+    border-top: 1px solid var(--linea);
+}
+
+.footer-container p {
+    font-size: 0.75rem;
+    color: var(--secondario);
+}
+
+
+/* =====================================================================
+   14. MOBILE  (schermi fino a 768px)
+===================================================================== */
+
+@media (max-width: 768px) {
+
+    /* tipografia */
+    h1 { font-size: 1.4rem; }
+    h2 { font-size: 1.15rem; }
+
+    .logo a {
+        font-size: 1.35rem;
+    }
+
+    /* intro: titolo sopra, link sotto */
+    .intro {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .intro-titolo,
+    .intro-link {
+        width: 100%;
+    }
+
+    /* libri: testo sopra, copertine affiancate sotto */
+    .libri {
+        flex-wrap: wrap;
+    }
+
+    .libri-testo {
+        flex: none;
+        width: 100%;
+    }
+
+    .libro img {
+        height: 160px;
+    }
+
+    /* striscia TeAch Music: logo sopra, testo sotto */
+    .left-col,
+    .right-col {
+        width: 100%;
+    }
+
+    /* tre schede: una sotto l'altra */
+    .tre-colonne {
+        grid-template-columns: 1fr;
+    }
+}
