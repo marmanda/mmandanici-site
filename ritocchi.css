@@ -232,7 +232,7 @@ header::after {
     gap: 28px;
     /* Per uno sfondo leggero, togli i commenti alle due righe seguenti:*/
     background: var(--tenue);
-    padding: 16px 24px; */
+    padding: 16px 24px; 
 }
 
 .left-col {
@@ -269,24 +269,36 @@ header::after {
 
 .tre-colonne {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 32px;
-    width: 100%;
+}
+
+.scheda {
+    min-width: 0;
 }
 
 .scheda img {
     display: block;
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
+   width: 100%;
+   height: 200px;
+   object-fit: cover;
+}
+.scheda {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
 }
 
 .scheda h3 {
-    margin-top: 14px;
+    margin-top: 12px;
 }
 
 .scheda p {
-    margin-top: 6px;
+    flex: 1;              /* occupa lo spazio libero e spinge il link in basso */
+}
+
+.scheda a {
+    margin-top: 12px;
 }
 
 
@@ -396,8 +408,7 @@ footer {
         width: 100%;
     }
 
-    /* tre schede: una sotto l'altra */
     .tre-colonne {
-        grid-template-columns: 1fr;
-    }
+    flex-direction: column;
+}
 }
