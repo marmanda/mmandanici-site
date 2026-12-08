@@ -409,7 +409,8 @@ footer {
     }
 
     .tre-colonne {
-    flex-direction: column;
+    grid-template-columns: 1fr;
+}
 }
 }
 /* DME grid*/
@@ -453,3 +454,53 @@ footer {
     }
 
 }
+/* ===== Schede DME con immagine di sfondo ===== */
+
+.scheda-dme {
+    position: relative;
+    overflow: hidden;
+    min-height: 320px;
+    background: var(--inchiostro);
+}
+
+/* sfondo: copre l'intera scheda, qualunque sia la sua altezza */
+.scheda-dme::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: var(--img);
+    background-size: cover;
+    background-position: center;
+    filter: grayscale(100%);
+    opacity: .35;              /* più basso = più scuro */
+    z-index: 0;
+}
+
+.scheda-overlay {
+    position: relative;        /* sta sopra lo sfondo */
+    z-index: 1;
+    padding: 20px;
+}
+
+.scheda-overlay h3,
+.scheda-overlay p,
+.scheda-overlay li {
+    color: #fff;
+    margin-top: 0;
+}
+
+.scheda-overlay h3 {
+    text-transform: uppercase;
+    letter-spacing: .03em;
+}
+
+.scheda-overlay ul {
+    margin: 12px 0 0;
+    padding-left: 18px;
+}
+
+.container .scheda-overlay a {
+    color: #fff;
+    margin-top: 0;
+}
+
