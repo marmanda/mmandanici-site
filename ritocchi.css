@@ -412,3 +412,44 @@ footer {
     flex-direction: column;
 }
 }
+/* DME grid*/
+
+.dme-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+    margin-top:40px;
+}
+
+.dme-intro{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+    margin:40px 0;
+}
+
+.dme-intro-text{
+    flex:1;
+}
+
+.dme-intro-book img{
+    width: 120px;
+    height:auto;
+    display:block;
+    margin:0 auto 8px auto;
+}
+
+
+@media (max-width: 768px){
+
+    .dme-intro{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .dme-intro-book img{
+        width:180px;
+    }
+
+}
