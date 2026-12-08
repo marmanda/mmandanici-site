@@ -504,3 +504,53 @@ footer {
     margin-top: 0;
 }
 
+/* ===== Pagina ADMIs: strumenti ===== */
+
+.adm-intro ul {
+    margin: 12px 0 0;
+    padding-left: 18px;
+}
+
+/* una riga per strumento: immagine a sinistra, testo a destra */
+.strumento {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+    gap: 32px;
+    align-items: center;
+}
+
+.strumento img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.strumento-testo h3 {
+    font-size: 1.15rem;
+    margin: 0 0 8px;
+}
+
+.strumento-testo p {
+    margin-top: 0;
+}
+
+.strumento-testo p + p {
+    margin-top: 10px;
+}
+
+.strumento-testo ul {
+    margin: 10px 0 0;
+    padding-left: 18px;
+}
+
+/* il click sui link interni (#physical ecc.) non finisce sotto l'intestazione */
+h2[id] {
+    scroll-margin-top: 16px;
+}
+
+@media (max-width: 768px) {
+    .strumento {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+}
