@@ -412,7 +412,7 @@ footer {
     grid-template-columns: 1fr;
 }
 }
-}
+
 /* DME grid*/
 
 .dme-grid{
@@ -552,5 +552,19 @@ h2[id] {
     .strumento {
         grid-template-columns: 1fr;
         gap: 14px;
+    }
+}
+
+/* tre schede affiancate su schermi larghi */
+.tre-colonne {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+}
+
+/* una sola colonna su schermi stretti */
+@media (max-width: 768px) {
+    .tre-colonne {
+        grid-template-columns: 1fr;
     }
 }
