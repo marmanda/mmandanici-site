@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suonare le note con Strudel</title>
+  <meta name="description" content="Imparare a suonare note, accordi e sequenze melodiche con Strudel.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../ritocchi.css">
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo"><a href="../index.html">Marcella Mandanici</a></div>
+
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../bio.html">Bio</a>
+      <a href="../DME.html">DME</a>
+      <a href="../ADMIs.html">ADMIs</a>
+      <a href="https://notouch.org/">Handscapes</a>
+
+      <div class="dropdown">
+        <a href="../coding.html" class="active">Coding</a>
+        <div class="dropdown-content">
+          <a href="intro.html">Introduzione a Strudel</a>
+          <a href="suonare_le_note.html">Suonare le note con Strudel</a>
+          <a href="effetti.html">Effetti e schemi ritmici</a>
+          <a href="come_funzionano.html">Come funzionano gli effetti?</a>
+          <a href="modelli.html">Modelli melodici</a>
+          <a href="scale.html">Scale, arpeggi e accordi in Strudel</a>
+          <a href="notazione.html">Notazione ritmica e altro ...</a>
+          <a href="riassunto.html">Riassunto</a>
+          <a href="forma.html">La forma musicale</a>
+          <a href="makey.html">Strudel e Makey Makey</a>
+        </div>
+      </div>
+
+      <a href="../publications.html">Publications</a>
+      <a href="../music.html">Music</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="../img/mm.png" alt="Hero image">
+</section>
+
+<div class="container">
+<h1>Come funzionano gli effetti?</h1>
+
+<p>
+Nella guida precedente abbiamo applicato alcuni effetti ai suoni modificandone
+notevolmente il timbro. In questa pagina cerchiamo di capire più da vicino
+come operano le funzioni utilizzate.
+</p>
+
+<hr class="pentagramma">
+
+<h2>Filtro passabasso</h2>
+
+<div class="tre colonne">
+
+<p>
+Il filtro passabasso ("lpf") elimina dal suono
+tutte le frequenze superiori a una certa
+soglia. Le immagini qui accanto sono due
+sonogrammi di quattro suoni di piatto i cui
+impulsi sono chiaramente riconoscibili
+dall'intensità del colore. Come si può
+vedere i suoni sono formati da varie
+frequenze rappresentate dalle numerose righe
+colorate sovrapposte. Ancora una volta
+l'intensità del colore ci dice che la
+frequenza fondamentale di questi suoni si
+attesta intorno ai 500 Hz (0.5k nel
+grafico). Però al di sopra di questa
+frequenza ce ne sono molte altre di minore
+intensità, con una certa energia fra i 4250
+e i 4700 Hz circa. Questo è chiamato lo
+spettro del suono, ed è qui che agisce il
+filtro. Nel sonogramma di sinistra è
+rappresentato il sonogramma del suono senza
+filtro. Nel sonogramma di destra invece
+possiamo osservare l'effetto del filtro.
+Ricordiamo che per applicare il filtro
+abbiamo usato la funzione "lpf" accompagnata
+da una serie di numeri che abbiamo chiamato
+argomenti. Nel caso del filtro passabasso
+l'argomento indica la frequenza al di sopra
+della quale le componenti sono attenuate,
+detta anche frequenza di taglio. Ricordiamo
+che gli argomenti del filtro erano in
+sequenza 2000, 1000, 500, 200. Nel
+sonogramma di destra si possono vedere i
+risultati osservando come il primo colpo di
+piatto sia molto meno ricco in frequenze
+rispetto al piatto originale. Man mano la
+frequenza di taglio si abbassa lo spettro si
+riduce sempre più, creando un effetto di
+forte attenuazione del suono stesso.
+</p>
+
+</div>
+
+<div>
+
+<img src="../img/lpf-originale.png" alt="Sonogramma originale">
+
+<br>
+
+<img src="../img/lpf-filtrato.png" alt="Sonogramma filtrato">
+
+</div>
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+<footer>
+  <div class="footer-container">
+    <p>Contacts: <a href="mailto:mmandanici@gmail.com">mmandanici@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

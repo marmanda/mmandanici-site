@@ -1,1 +1,311 @@
+<!DOCTYPE html>
+<html lang="it">
 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suonare le note con Strudel</title>
+  <meta name="description" content="Imparare a suonare note, accordi e sequenze melodiche con Strudel.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../ritocchi.css">
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo"><a href="../index.html">Marcella Mandanici</a></div>
+
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../bio.html">Bio</a>
+      <a href="../DME.html">DME</a>
+      <a href="../ADMIs.html">ADMIs</a>
+      <a href="https://notouch.org/">Handscapes</a>
+
+      <div class="dropdown">
+        <a href="../coding.html" class="active">Coding</a>
+        <div class="dropdown-content">
+          <a href="intro.html">Introduzione a Strudel</a>
+          <a href="suonare_le_note.html">Suonare le note con Strudel</a>
+          <a href="effetti.html">Effetti e schemi ritmici</a>
+          <a href="come_funzionano.html">Come funzionano gli effetti?</a>
+          <a href="modelli.html">Modelli melodici</a>
+          <a href="scale.html">Scale, arpeggi e accordi in Strudel</a>
+          <a href="notazione.html">Notazione ritmica e altro ...</a>
+          <a href="riassunto.html">Riassunto</a>
+          <a href="forma.html">La forma musicale</a>
+          <a href="makey.html">Strudel e Makey Makey</a>
+        </div>
+      </div>
+
+      <a href="../publications.html">Publications</a>
+      <a href="../music.html">Music</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="../img/mm.png" alt="Hero image">
+</section>
+
+<div class="container">
+
+  <h1>Suonare le note con Strudel</h1>
+
+  <p>
+    Nella pagina introduttiva abbiamo imparato ad eseguire vari suoni percussivi e a
+    regolarne le durate. Qui impareremo a suonare delle vere e proprie note,
+    organizzando le sequenze sia col suono sia col ritmo.
+  </p>
+
+  <hr class="pentagramma">
+
+  <div class="strudel-riga col-40-60 h-basss">
+
+    <div>
+      <p>
+        Per suonare le note in Strudel bisogna usare la funzione
+        <strong>note</strong>. Dopo la funzione si aprono delle parentesi tonde,
+        seguite dalle virgolette e dalle note. Dopo le note si chiudono sia le
+        virgolette sia la parentesi tonda. Segue poi la funzione
+        <strong>s</strong> (sinonima di <strong>sound</strong>) che stabilisce
+        il timbro da utilizzare, in questo caso <em>piano</em>.
+      </p>
+    </div>
+
+    <iframe title="Esempio 1"
+      src="https://strudel.cc/#bm90ZSgiNjAgNjQgNjcgNzIiKSAucygicGlhbm8iKQ%3D%3D"></iframe>
+
+  </div>
+
+
+  <div class="strudel-riga col-40-60 h-basss">
+
+    <div>
+      <p>
+        Come si scrivono le note in Strudel? Nell'esempio precedente le note
+        erano rappresentate dai numeri 60, 64, 67 e 72. Proviamo ora a
+        modificarli.
+      </p>
+    </div>
+
+    <iframe title="Esempio 2"
+      src="https://strudel.cc/#bm90ZSgiNDggNjAgNzIgODQiKSAucygicGlhbm8iKQ%3D%3D"></iframe>
+
+  </div>
+
+
+  <div class="strudel-riga col-40-60" h-basss>
+
+    <div>
+      <p>
+        Per chi conosce la tastiera del pianoforte, ecco alcune corrispondenze
+        tra numeri MIDI e note. Le note possono essere scritte sia con i numeri
+        sia con le lettere.
+      </p>
+    </div>
+
+    <div>
+      <img src="../img/tastiera-midi.jpeg"
+        alt="Corrispondenza fra numeri MIDI e note" 
+        style="max-width:500px; width:100%; height: 200px;">
+    </div>
+
+  </div>
+
+
+  <div class="strudel-riga col-40-60 h-basss">
+
+    <div>
+      <p>
+        Non è necessario imparare subito queste corrispondenze. Per il momento
+        puoi anche usare sequenze semplici o inventate come queste.
+      </p>
+    </div>
+
+    <iframe
+      src="https://strudel.cc/#bm90ZSgiNjAgNzAgMzAgNDAgNjAgODAgMjAiKSAucygicGlhbm8iKQ%3D%3D"></iframe>
+
+  </div>
+
+
+  <div class="strudel-riga col-intera h-basss">
+    <iframe
+      src="https://strudel.cc/#bm90ZSgiYTIgYjIgYyBkIGUgZiBnIikgLnMoInBpYW5vIik%3D"></iframe>
+  </div>
+
+
+  <div class="strudel-riga col-intera h-basss">
+    <iframe
+      src="https://strudel.cc/#bm90ZSgiNjAgNjUgNjEgNjYgNjIgNjcgNjMgNjgiKSAucygicGlhbm8iKQ%3D%3D"></iframe>
+  </div>
+
+
+  <div class="strudel-riga col-30-70 h-bassa">
+
+    <div>
+
+      <p>
+        Come per le percussioni si possono utilizzare timbri differenti:
+      </p>
+
+      <ul>
+        <li>gm_electric_guitar_muted</li>
+        <li>gm_acoustic_bass</li>
+        <li>gm_voice_oohs</li>
+        <li>gm_blown_bottle</li>
+        <li>sawtooth</li>
+        <li>square</li>
+        <li>triangle</li>
+      </ul>
+
+    </div>
+
+    <iframe
+      src="https://strudel.cc/#bm90ZSgiNjAgNTkgNjAgNjIgNjAgNTcgNjAgNjQiKSAucygidHJpYW5nbGUiKSA%3D"></iframe>
+
+  </div>
+
+
+  <div class="strudel-riga col-30-70 h-basss">
+
+    <div>
+      <p>
+        Finora abbiamo suonato una nota alla volta. Proviamo ora a
+        sovrapporre più sequenze, racchiudendole tra parentesi quadre
+        e separandole con una virgola.
+      </p>
+    </div>
+
+    <iframe
+      src="https://strudel.cc/#bm90ZSgiWzYwIDYyIDY0XSwgWzY0IDY1IDY3XSIpIC5zKCJnbV9ibG93bl9ib3R0bGUiKSA%3D"></iframe>
+
+  </div>
+
+
+  <div class="strudel-riga col-30-70 h-basss">
+
+    <div>
+      <p>
+        Che cosa succede se una sequenza è più lunga dell'altra?
+      </p>
+    </div>
+
+    <iframe
+      src="https://strudel.cc/#bm90ZSgiWzYwIDYyIDY0XSwgWzY0IDY1IDY3IDcyXSIpIC5zKCJnbV9ibG93bl9ib3R0bGUiKSA%3D"></iframe>
+
+  </div>
+
+
+  <div class="strudel-riga col-30-70 h-basss">
+
+    <div>
+      <p>
+        Un altro modo per scrivere la stessa sequenza consiste nel
+        raggruppare le note nelle parentesi quadre separandole con una virgola.
+      </p>
+    </div>
+
+    <iframe
+      src="https://strudel.cc/#bm90ZSgiWzYwLCA2NF0gWzYyLCA2NV0gWzY0LCA2N10iKS5zKCJnbV9ibG93bl9ib3R0bGUiKQ%3D%3D"></iframe>
+
+  </div>
+
+
+  <div class="strudel-riga col-30-70 h-basss">
+
+    <div>
+      <p>
+        Si possono creare anche sequenze miste nelle quali alcune note
+        sono singole e altre doppie. La sequenza termina con un accordo,
+        cioè con tre o più note eseguite contemporaneamente.
+      </p>
+    </div>
+
+    <iframe
+      src="https://strudel.cc/#bm90ZSgiYyBbZCwgYjJdIGUgW2YsIGRdIGcgW2EsIGZdIGIgW2M0LCBnLCBlLCBjXSIpLnMoInBpYW5vIik%3D"></iframe>
+
+  </div>
+
+
+  <div class="strudel-riga col-40-60 h-basss">
+
+    <div>
+      <p>
+        Allo stesso modo delle note si possono sovrapporre anche più timbri,
+        separando i nomi degli strumenti con una virgola.
+      </p>
+    </div>
+
+    <iframe
+      src="https://strudel.cc/#bm90ZSgiYyBbZCwgYjJdIGUgW2YsIGRdIGcgW2EsIGZdIGIgW2M0LCBnLCBlLCBjXSIpLnMoInBpYW5vLCBnbV9rYWxpbWJhIikK"></iframe>
+
+  </div>
+
+  <hr class="pentagramma">
+
+  <h2>Esercizi</h2>
+
+  <ol>
+    <li>Scrivere una sequenza di cinque note consecutive ascendenti utilizzando la notazione in lettere.</li>
+    <li>Riscrivere la stessa sequenza utilizzando la notazione numerica MIDI.</li>
+    <li>Utilizzare la stessa sequenza eseguendola con un timbro diverso.</li>
+    <li>Aggiungere una seconda sequenza inventata da te ma con due note in meno.</li>
+    <li>Comporre una sequenza di tre accordi formati da quattro note ciascuno.</li>
+  </ol>
+
+
+  <div class="strudel-riga col-intera">
+
+    <div>
+      <p>
+        Puoi ora inventare nuove sequenze oppure modificare quelle proposte qui sotto.
+      </p>
+    </div>
+
+  </div>
+
+
+  <div class="strudel-riga col-intera h-basss">
+
+    <iframe
+      src="https://strudel.cc/#bm90ZSAoIjYwIDY0IFs2NywgNzBdIDY1IDY5ICIpLnMgKCJwaWFubyIp"></iframe>
+  </div>
+  <div class="strudel-riga col-intera h-basss">
+    <iframe
+      src="https://strudel.cc/#bm90ZSgiPFtjIGUgZyBiYl0gW2YgYSBjNCBlYjRdPioyIikucygiZ21fdm9pY2Vfb29ocywgZ21fa2FsaW1iYSIpCg%3D%3D"></iframe>
+
+  </div>
+
+
+  <div class="strudel-riga col-intera h-basss">
+
+    <iframe
+      src="https://strudel.cc/#bm90ZSAoIltjIGM0IF0sIFthIGE0XSwgW2YzIGU0IF0sIFtkMyBnNF0iKS5zICgicGlhbm8iKQ%3D%3D"></iframe>
+
+  </div>
+
+
+  <div class="bottoni">
+
+    <a class="bottone" href="intro.html">
+      Torna alla pagina precedente
+    </a>
+
+    <a class="bottone" href="effetti.html">
+      Vai alla prossima pagina
+    </a>
+
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-container">
+    <p>Contacts: <a href="mailto:mmandanici@gmail.com">mmandanici@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
