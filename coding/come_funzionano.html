@@ -62,68 +62,81 @@ come operano le funzioni utilizzate.
 
 <h2>Filtro passabasso</h2>
 
-<div class="tre colonne">
+<div class="strudel-riga col-60-40">
 
-<p>
-Il filtro passabasso ("lpf") elimina dal suono
-tutte le frequenze superiori a una certa
-soglia. Le immagini qui accanto sono due
-sonogrammi di quattro suoni di piatto i cui
-impulsi sono chiaramente riconoscibili
-dall'intensità del colore. Come si può
-vedere i suoni sono formati da varie
-frequenze rappresentate dalle numerose righe
-colorate sovrapposte. Ancora una volta
-l'intensità del colore ci dice che la
-frequenza fondamentale di questi suoni si
-attesta intorno ai 500 Hz (0.5k nel
-grafico). Però al di sopra di questa
-frequenza ce ne sono molte altre di minore
-intensità, con una certa energia fra i 4250
-e i 4700 Hz circa. Questo è chiamato lo
-spettro del suono, ed è qui che agisce il
-filtro. Nel sonogramma di sinistra è
-rappresentato il sonogramma del suono senza
-filtro. Nel sonogramma di destra invece
-possiamo osservare l'effetto del filtro.
-Ricordiamo che per applicare il filtro
-abbiamo usato la funzione "lpf" accompagnata
-da una serie di numeri che abbiamo chiamato
-argomenti. Nel caso del filtro passabasso
-l'argomento indica la frequenza al di sopra
-della quale le componenti sono attenuate,
-detta anche frequenza di taglio. Ricordiamo
-che gli argomenti del filtro erano in
-sequenza 2000, 1000, 500, 200. Nel
-sonogramma di destra si possono vedere i
-risultati osservando come il primo colpo di
-piatto sia molto meno ricco in frequenze
-rispetto al piatto originale. Man mano la
-frequenza di taglio si abbassa lo spettro si
-riduce sempre più, creando un effetto di
-forte attenuazione del suono stesso.
-</p>
+  <div>
+
+    <p>
+      Il filtro passabasso (<strong>"lpf"</strong>) elimina dal suono
+      tutte le frequenze superiori a una certa
+      soglia. Le immagini qui accanto sono due
+      sonogrammi di quattro suoni di piatto i cui
+      impulsi sono chiaramente riconoscibili
+      dall'intensità del colore. Come si può
+      vedere i suoni sono formati da varie
+      frequenze rappresentate dalle numerose righe
+      colorate sovrapposte. Ancora una volta
+      l'intensità del colore ci dice che la
+      frequenza fondamentale di questi suoni si
+      attesta intorno ai 500 Hz (0.5k nel
+      grafico). Però al di sopra di questa
+      frequenza ce ne sono molte altre di minore
+      intensità, con una certa energia fra i 4250
+      e i 4700 Hz circa.
+    </p>
+
+    <p>
+      Questo è chiamato lo spettro del suono, ed è qui che agisce il
+      filtro. Nel sonogramma di sinistra è
+      rappresentato il sonogramma del suono senza
+      filtro. Nel sonogramma di destra invece
+      possiamo osservare l'effetto del filtro.
+    </p>
+
+    <p>
+      Ricordiamo che per applicare il filtro
+      abbiamo usato la funzione <strong>"lpf"</strong> accompagnata
+      da una serie di numeri che abbiamo chiamato
+      argomenti. Nel caso del filtro passabasso
+      l'argomento indica la frequenza al di sopra
+      della quale le componenti sono attenuate,
+      detta anche frequenza di taglio.
+    </p>
+
+    <p>
+      Ricordiamo che gli argomenti del filtro erano in
+      sequenza 2000, 1000, 500, 200. Nel
+      sonogramma di destra si possono vedere i
+      risultati osservando come il primo colpo di
+      piatto sia molto meno ricco in frequenze
+      rispetto al piatto originale. Man mano la
+      frequenza di taglio si abbassa lo spettro si
+      riduce sempre più, creando un effetto di
+      forte attenuazione del suono stesso.
+    </p>
+
+  </div>
+
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; max-width:100px;
+    margin:0 auto; align-items:start;">
+
+    <img src="../img/lpf-originale.png"
+         alt="Sonogramma originale">
+
+    <img src="../img/lpf-filtrato.png"
+         alt="Sonogramma filtrato">
+
+  </div>
 
 </div>
 
-<div>
-
-<img src="../img/lpf-originale.png" alt="Sonogramma originale">
-
-<br>
-
-<img src="../img/lpf-filtrato.png" alt="Sonogramma filtrato">
-
-</div>
-
-</div>
 
 
 
 
 
 
-</div>
+
 
 
 

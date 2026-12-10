@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modelli melodici - Strudel</title>
+  <meta name="description" content="Strudel: cicli, sequenze e sottosequenze, moltiplicatori e divisori, parentesi angolari e quadre.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../ritocchi.css">
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo"><a href="../index.html">Marcella Mandanici</a></div>
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../bio.html">Bio</a>
+      <a href="../DME.html">DME</a>
+      <a href="../ADMIs.html">ADMIs</a>
+      <a href="https://notouch.org/">Handscapes</a>
+
+      <div class="dropdown">
+        <a href="../coding.html" class="active">Coding</a>
+        <div class="dropdown-content">
+          <a href="intro.html">Introduzione a Strudel</a>
+          <a href="suonare_le_note.html">Suonare le note con Strudel</a>
+          <a href="effetti.html">Effetti e schemi ritmici</a>
+          <a href="come_funzionano.html">Come funzionano gli effetti?</a>
+          <a href="modelli.html">Modelli melodici</a>
+          <a href="scale.html">Scale, arpeggi e accordi in Strudel</a>
+          <a href="notazione.html">Notazione ritmica e altro ...</a>
+          <a href="riassunto.html">Riassunto</a>
+          <a href="forma.html">La forma musicale</a>
+          <a href="makey.html">Strudel e Makey Makey</a>
+        </div>
+      </div>
+
+      <a href="../publications.html">Publications</a>
+      <a href="../music.html">Music</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="../img/mm.png" alt="Hero image">
+</section>
+
+
+<div class="container">
+
+  <h1>Modelli melodici</h1>
+
+
+  <!-- ===================== CICLI ===================== -->
+  <div>
+    <h2>Cicli</h2>
+    <p>
+      Ricapitoliamo un po' quanto detto finora. Quando premiamo "play" Strudel inizia
+      automaticamente a suonare all'interno di un ciclo di due secondi (loop) che è
+      rappresentato dallo spazio compreso fra le virgolette. Le note scritte riempiono
+      il ciclo distribuendo la durata degli eventi nell'arco dei due secondi. Quindi
+      più eventi ci sono, minore sarà la loro durata. Ciò rende molto facile la
+      realizzazione di ritmi irregolari come quintine, settimine, etc.
+    Ma se, come nel terzo esempio, racchiudiamo tutto all'interno delle parentesi
+      angolari, ogni evento durerà per un ciclo intero, cioè due secondi.
+    </p>
+  </div>
+
+  <div class="strudel-riga col-3 h-basss">
+    <iframe title="Cicli 1" src="https://strudel.cc/#IHMoImh0IGNyIGJkIG9oIHJpbSIpCgogCg%3D%3D"></iframe>
+    <iframe title="Cicli 2" src="https://strudel.cc/#cygiaHQgY3IgYmQgb2ggcmltIGx0IHJkIikKCiAK"></iframe>
+    <iframe title="Cicli 3" src="https://strudel.cc/#IHMoIjxodCBjciBiZD4iKQo%3D"></iframe>
+  </div>
+
+
+
+
+  <!-- ===================== SEQUENZE E SOTTOSEQUENZE ===================== -->
+  <div>
+    <h2>Sequenze e sottosequenze</h2>
+    <p>
+      Gli eventi posti all'interno delle virgolette sono delle sequenze che vengono
+      eseguite all'interno del ciclo. Se all'interno delle sequenze si vogliono
+      raggruppare degli eventi si usano le parentesi quadre "[ ]" dando così luogo a
+      una sottosequenza (vedi il secondo esempio). Analogamente a quanto avviene
+      all'interno del ciclo anche il tempo delle sottosequenze viene suddiviso in base
+      al numero di elementi presenti (vedi il terzo esempio).
+    </p>
+  </div>
+
+  <div class="strudel-riga col-2 h-basss">
+    <iframe title="Sequenze 1" src="https://strudel.cc/#bm90ZSgiYSBjNCBlNCBhNCAiKSAKLnMoInBpYW5vIik%3D"></iframe>
+    <iframe title="Sequenze 2" src="https://strudel.cc/#bm90ZSgiYSBbYzQgZDRdIGU0IGE0ICIpCi5zKCJwaWFubyIp"></iframe>
+    
+  </div>
+  <div class="strudel-riga col-2 h-basss">
+<iframe title="Sequenze 3" src="https://strudel.cc/#bm90ZSgiYSBbYzQgZDQgYzQgZDRdIGU0IGE0ICIpIAoucygicGlhbm8iKQ%3D%3D"></iframe>
+  </div>
+
+
+  <!-- ===================== MOLTIPLICATORI E DIVISORI ===================== -->
+  <div>
+    <h2>Moltiplicatori e divisori</h2>
+    <p>
+      Se si vuole accelerare o rallentare la velocità di una sequenza basta chiuderla
+      fra parentesi quadre e moltiplicarla o dividerla per un numero anche frazionario.
+    </p>
+  </div>
+
+  <div class="strudel-riga h-basss">
+    <iframe title="Moltiplicatori 1" src="https://strudel.cc/#bm90ZSgiYSBjNCBlNCBhNCAiKSAucygicGlhbm8iKQogCg%3D%3D"></iframe>
+    <iframe title="Moltiplicatori 2" src="https://strudel.cc/#bm90ZSgiW2EgYzQgZTQgYTRdKjIgIikgLnMoInBpYW5vIikKCiAK"></iframe>
+  </div>
+
+  <div>
+    <p>
+      I moltiplicatori e divisori possono però essere usati anche per modificare la
+      sequenza melodica. Il moltiplicatore può essere applicato a una sottosequenza per
+      ripeterla per un dato numero di volte (primo esempio). Il divisore invece divide
+      la sottosequenza per il numero indicato provocando un'alternanza nel percorso di
+      lettura del ciclo (secondo esempio). Cosa succede se il numero divisore è maggiore 
+      delle note della sottosequenza? E cosa succede se si usa un numero decimale?
+    </p>
+  </div>
+
+  <div class="strudel-riga h-basss">
+    <iframe title="Moltiplicatore su sottosequenza" src="https://strudel.cc/#bm90ZSgiYSBbYzQgZDRdKjIgZTQgYTQiKSAucygicGlhbm8iKQoKIAo%3D"></iframe>
+    <iframe title="Divisore su sottosequenza" src="https://strudel.cc/#bm90ZSgiYSBbYzQgZDRdLzIgZTQgYTQiKSAucygicGlhbm8iKQoKIAo%3D"></iframe>
+  </div>
+
+ 
+
+
+  <!-- ===================== COMBINAZIONI ===================== -->
+  <div>
+    <h2>Combinazioni di parentesi angolari e quadrate</h2>
+    <p>
+      La combinazione dell'uso di parentesi angolari e quadrate consente interessanti
+      possibilità. Nel primo esempio le parentesi angolari delimitano le note che si
+      alternano nella lettura del ciclo. Nel secondo esempio lo stesso principio è
+      stato utilizzato per creare un ochetus fra la prima nota e le altre racchiuse
+      fra parentesi angolari. Nel terzo esempio la sequenza racchiusa fra parentesi
+      quadre occupa un intero ciclo ed è ripetuta quattro volte.
+    </p>
+  </div>
+
+  <div class="strudel-riga col-2 h-basss">
+    <iframe title="Combinazioni 1" src="https://strudel.cc/#bm90ZSgiYSBjNCBkNCA8ZTQgYTQ%2BIikgCi5zKCJwaWFubyIpIAoKIAo%3D"></iframe>
+    <iframe title="Combinazioni 2" src="https://strudel.cc/#bm90ZSgiW2M0IDxjIGQgZSBmIGcgYSBiID5dKjIgIikgCi5zKCJwaWFubyIp"></iframe>
+    <iframe title="Combinazioni 3" src="https://strudel.cc/#bm90ZSgiPFtjIGM0XSo0IFtmIGM0XSo0IFtkIGM0IF0qNCBbZyBiXSo0PiAiKQoucygicGlhbm8iKQogCg%3D%3D"></iframe>
+  </div>
+
+
+
+
+  <!-- ===================== ESEMPI ===================== -->
+  <div>
+    <h2>Esempi</h2>
+    <p>Qui sotto ci sono due piccoli esempi da cui puoi partire per creare qualcosa di tuo...</p>
+  </div>
+
+  <div class="strudel-riga col-intera h-media">
+    <iframe title="Esempio completo 1" src="https://strudel.cc/#JDogbm90ZSgiPFthIGUgYSBjNF0qMiBbYiBnIGIgZTRdKjI%2BIikuIHMoImdtX2dsb2NrZW5zcGllbCIpIAoubHBmICgiMTAwMCA1MDAiKS5kZWxheSgiMC4zIikgLnJvb20oIjAuOCIpCgokOiBub3RlKCI8W2EyIGcyXSBbZjIgZTJdPi8yIikucygiZ21fYWNvdXN0aWNfYmFzcyIpLmxwZiAoIjw1MDAgMjAwPiIpLmdhaW4oIjwgMC41IDAuNCAwLjMgMC4yPiIpCiQ6IHMoInNkIH4gfiByaW0iKS4gZ2FpbiAoIjAuMiAwLjUiKS5kZWxheSgiMC4zIikgLnJvb20oIjAuOCIp"></iframe>
+    <iframe title="Esempio completo 2" src="https://strudel.cc/#JDogbm90ZSgiPFtjIGM0XSo0IFtmIGM0XSo0IFtkIGM0IF0qNCBbZyBiXSo0PiAiKQoucygicGlhbm8iKQokOiBub3RlICgiPGMgYTIgZjIgZzI%2BIikucygiZ21fZnJldGxlc3NfYmFzcyIpCi5kZWxheSgiPDAuOSAwLjcgMC41IDAuMz4iKQokOiBzKCI8W3NkIH4gb2ggfiBdKjI%2BIikubHBmKCIgPDUwMCAxNTAwIDMwMCAyMDAwPiIpCi5kZWxheSgiPDAuOSAwLjcgMC41IDAuMz4iKQogCg%3D%3D"></iframe>
+  </div>
+
+  <div class="bottoni">
+    <a class="bottone" href="effetti.html">Torna alla pagina precedente</a>
+    <a class="bottone" href="scale.html">Vai alla prossima pagina</a>
+  </div>
+
+</div>
+
+
+<footer>
+  <div class="footer-container">
+    <p>Contacts: <a href="mailto:mmandanici@gmail.com">mmandanici@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

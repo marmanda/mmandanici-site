@@ -577,11 +577,12 @@ h2[id] {
     align-items: start;
 }
 
-/* proporzioni: regole dirette, più specifiche di quella base */
+/* proporzioni */
 .container .strudel-riga.col-30-70  { grid-template-columns: minmax(0, 3fr) minmax(0, 7fr) !important; }
 .container .strudel-riga.col-40-60  { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) !important; }
 .container .strudel-riga.col-60-40  { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr) !important; }
 .container .strudel-riga.col-intera { grid-template-columns: minmax(0, 1fr) !important; }
+.container .strudel-riga.col-3      { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
 
 .container .strudel-riga > * {
     min-width: 0;
@@ -602,20 +603,25 @@ h2[id] {
 .h-media { --h: 300px; }
 .h-alta  { --h: 450px; }
 
+/* linea di separazione fra un esempio e il successivo */
+.container .strudel-riga + .strudel-riga {
+    border-top: 2px solid var(--linea);
+    padding-top: 24px;
+}
+
 /* mobile: una colonna sola (deve stare DOPO le regole delle colonne) */
 @media (max-width: 768px) {
     .container .strudel-riga,
     .container .strudel-riga.col-30-70,
     .container .strudel-riga.col-40-60,
     .container .strudel-riga.col-60-40,
-    .container .strudel-riga.col-intera {
+    .container .strudel-riga.col-intera,
+    .container .strudel-riga.col-3 {
         grid-template-columns: minmax(0, 1fr) !important;
         gap: 14px;
     }
 }
-/* linea di separazione fra un esempio Strudel e il successivo */
-.container .strudel-riga + .strudel-riga {
-    border-top: 2px solid var(--linea);
-    padding-top: 24px;
-}
 
+p {
+    max-width: 120ch;   /* più largo; oppure "none" per nessun limite */
+}

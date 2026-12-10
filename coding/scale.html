@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scale, arpeggi e accordi in Strudel</title>
+  <meta name="description" content="Strudel: scale, arpeggi, accordi, funzioni off, transpose e add.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../ritocchi.css">
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo"><a href="../index.html">Marcella Mandanici</a></div>
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../bio.html">Bio</a>
+      <a href="../DME.html">DME</a>
+      <a href="../ADMIs.html">ADMIs</a>
+      <a href="https://notouch.org/">Handscapes</a>
+
+      <div class="dropdown">
+        <a href="../coding.html" class="active">Coding</a>
+        <div class="dropdown-content">
+          <a href="intro.html">Introduzione a Strudel</a>
+          <a href="suonare_le_note.html">Suonare le note con Strudel</a>
+          <a href="effetti.html">Effetti e schemi ritmici</a>
+          <a href="come_funzionano.html">Come funzionano gli effetti?</a>
+          <a href="modelli.html">Modelli melodici</a>
+          <a href="scale.html">Scale, arpeggi e accordi in Strudel</a>
+          <a href="notazione.html">Notazione ritmica e altro ...</a>
+          <a href="riassunto.html">Riassunto</a>
+          <a href="forma.html">La forma musicale</a>
+          <a href="makey.html">Strudel e Makey Makey</a>
+        </div>
+      </div>
+
+      <a href="../publications.html">Publications</a>
+      <a href="../music.html">Music</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="../img/mm.png" alt="Hero image">
+</section>
+
+
+<div class="container">
+
+  <h1>Scale, arpeggi e accordi in Strudel</h1>
+
+  <!-- INTRODUZIONE -->
+  <div>
+    <p>
+      Nella pagina dedicata a come eseguire le note in Strudel abbiamo fatto riferimento
+      a due diversi tipi di notazione delle altezze: o usando il numero di nota MIDI con
+      estensione da 0 a 127 (estensione della tastiera del pianoforte da 21 a 108),
+      oppure usando la notazione in lettere da "a" a "g" più il numero d'ottava (in
+      Strudel il numero predefinito d'ottava è il 3). Un modo per semplificare la scrittura melodica è l'utilizzo delle scale. Ogni
+      scala è definita da una nota di partenza (tonica) e da una sequenza di intervalli.
+    </p>
+  </div>
+
+ 
+
+
+  <!-- ===================== SCALE ===================== -->
+  <h2>Le scale</h2>
+
+  <div class="strudel-riga col-40-60">
+    <div>
+      <p>
+        Per eseguire le note di una scala in Strudel bisogna utilizzare due funzioni.
+        Una è <strong>"scale"</strong> seguita dal nome della fondamentale e dal tipo
+        di scala. L'altra è <strong>"n"</strong> che seleziona un dato indice
+        attribuito a una serie di valori. Per esempio "major" corrisponde alla serie di intervalli che caratterizzano la
+        scala maggiore. Questi possono essere richiamati attraverso i corrispondenti
+        indici.
+      </p>
+    </div>
+    <img src="https://mmandanici.it/wp-content/uploads/2025/10/Screenshot-2025-10-23-alle-18.25.02.png"
+         alt="Indici degli intervalli della scala maggiore" style="width:100%; height:auto;">
+  </div>
+
+  <div>
+    <p>
+      Quindi il primo codice qui sotto corrisponde all'esecuzione della scala di Do
+      maggiore, mentre il secondo a una scala esatonale con fondamentale Fa. All'indirizzo
+      <a href="https://github.com/tonaljs/tonal/blob/main/packages/scale-type/data.ts">https://github.com/tonaljs/tonal/blob/main/packages/scale-type/data.ts</a>
+      si possono trovare tutti i tipi di scala presenti in Strudel.
+    </p>
+  </div>
+
+  <div class="strudel-riga h-basss">
+    <iframe title="Scala di Do maggiore" src="https://strudel.cc/#bigiMCAxIDIgMyA0IDUgNiA3IikKLnNjYWxlKCJDOm1ham9yIik%3D"></iframe>
+    <iframe title="Scala con fondamentale Fa" src="https://strudel.cc/#bigiMCAxIDIgMyA0IDUiKQouc2NhbGUoIkY6cGVudGF0b25pYyIp"></iframe>
+  </div>
+
+
+
+
+  <!-- ===================== ARPEGGI E ACCORDI ===================== -->
+  <h2>Arpeggi e accordi</h2>
+
+  <div>
+    <p>
+      La stessa struttura si può utilizzare per arpeggi e accordi. La funzione
+      <strong>"decay"</strong> è stata aggiunta per accorciare il suono del pianoforte
+      fino quasi a rendere l'effetto dello staccato.
+    </p>
+  </div>
+
+  <div class="strudel-riga h-basss">
+    <iframe title="Arpeggio" src="https://strudel.cc/#bigiWzAgMiA0IDddKjIiKQouc2NhbGUoIkM6bWlub3IgRjptYWpvciIpCi5zKCJwaWFubyIpLmRlY2F5KCIxIC41Iik%3D"></iframe>
+    <iframe title="Accordo" src="https://strudel.cc/#bigiWzAsIDIsIDQsIDddKjIiKQouc2NhbGUoIkM6bWlub3IgRjptYWpvciIpCi5zKCJwaWFubyIpLmRlY2F5KCIxIC41Iik%3D"></iframe>
+  </div>
+
+  <div>
+    <p>
+      Arpeggi e accordi possono anche essere realizzati utilizzando le sigle accordali
+      più comuni, come negli esempi qui sotto. La lista delle sigle accordali è
+      reperibile all'indirizzo
+      <a href="https://github.com/tonaljs/tonal/blob/main/packages/chord-type/data.ts">https://github.com/tonaljs/tonal/blob/main/packages/chord-type/data.ts</a>
+    Da notare nell'ultimo esempio la funzione <strong>"clip"</strong> che allunga il
+      valore delle note producendo un effetto di legato.
+    </p>
+  </div>
+
+  <div class="strudel-riga h-bassa">
+    <iframe title="Accordi con sigle" src="https://strudel.cc/#bigiMCAxIDIgMyIpCi5jaG9yZCgiPEM3IEY3IERtIEc%2BIikKLnZvaWNpbmcoKQoucygiZ21fZWxlY3RyaWNfYmFzc19waWNrIikKLmRlbGF5KCIwLjMiKQ%3D%3D"></iframe>
+    <iframe title="Accordi con clip" src="https://strudel.cc/#bigiWzAgMSAyIDMgWzQsIDVdXSoyIikKLmNob3JkKCJDbTYgQW03Iikudm9pY2luZygpCi5zKCJnbV9lbGVjdHJpY19iYXNzX3BpY2siKQoubHBmKCIxNTAwIikuY2xpcCgiMyIp"></iframe>
+  </div>
+
+
+
+
+  <!-- ===================== OFF ===================== -->
+  <h2>La funzione "off"</h2>
+<div>
+    <p>
+      Un algoritmo molto interessante da esplorare è quello costituito dalla funzione
+      "off" che aggiunge nel tempo prescritto l'intervallo relativo all'indice espresso
+      da "add (n)". È un modo molto semplice di produrre arpeggi complessi e molto
+      ricchi. Nel primo esempio il riferimento è la scala di do minore. L'arpeggio viene
+      costruito a partire da do3 ("0") a cui ad ogni quarto di ciclo vengono aggiunti
+      l'intervallo dell'indice 2 (mib), e poi quello dell'indice 4 (sol) e dell'indice
+      6 (sib). Ma, basta cambiare un solo indice - come nell'esempio successivo - per
+      ottenere una combinazione molto più complessa... Riesci a spiegare cosa è
+      cambiato?
+    </p>
+  </div>
+
+  <div class="strudel-riga h-media">
+    <iframe title="Off, primo esempio" src="https://strudel.cc/#IjAiCi5vZmYoMS80LCBhZGQoMikpCi5vZmYoMS80LCBhZGQoMikpCi5vZmYoMS80LCBhZGQoMikpCi5uKCkKLnNjYWxlKCJDOm1pbm9yIikKLnMoImdtX2dsb2NrZW5zcGllbCIpCi5fcGlhbm9yb2xsKHsgbGFiZWxzOiAxIH0pCg%3D%3D"></iframe>
+    <iframe title="Off, secondo esempio" src="https://strudel.cc/#IjAiCi5vZmYoMS80LCBhZGQoMSkpCi5vZmYoMS80LCBhZGQoMikpCi5vZmYoMS80LCBhZGQoMikpCi5uKCkKLnNjYWxlKCJDOm1pbm9yIikKLnMoImdtX2dsb2NrZW5zcGllbCIpCi5fcGlhbm9yb2xsKHsgbGFiZWxzOiAxIH0pCg%3D%3D"></iframe>
+  </div>
+
+
+
+
+  <!-- ===================== TRANSPOSE E ADD ===================== -->
+  <h2>"Transpose" e "add"</h2>
+
+  <div>
+    <p>
+      Una funzione molto utile è anche "transpose" che trasporta una data sequenza
+      secondo gli intervalli indicati. "Add" invece deve essere annidata nella funzione
+      "n" e aggiunge il numero di indice ad ogni elemento della sequenza.
+      Nel secondo esempio la triade rappresentata dagli indici "0 2 4" viene costruita
+      su tutti i gradi della scala di do maggiore e in base a questi viene interpretata.
+      Si hanno infatti in sequenza una triade maggiore (primo grado), due minori
+      (secondo e terzo grado), due maggiori (quarto e quinto grado), una minore (sesto
+      grado), una diminuita (settimo grado) e una maggiore.
+    </p>
+  </div>
+
+  <div class="strudel-riga" style="--h: 200px">
+    <iframe title="Transpose" src="https://strudel.cc/#bigiMCAyIDQgNSA2IDUgNCAyIikKLnNjYWxlKCJDMjptaXhvbHlkaWFuIikKLnRyYW5zcG9zZSgiPDAgMCA1IDAgWzcgNV0gMCA%2BIikKLnMoImdtX2Fjb3VzdGljX2Jhc3M6MSIp"></iframe>
+    <iframe title="Add" src="https://strudel.cc/#bigiMCAyIDQiLmFkZCgiPDAgMSAyIDE%2BIikpCi5zY2FsZSgiQzptYWpvciIpCgo%3D"></iframe>
+  </div>
+
+  <div class="bottoni">
+    <a class="bottone" href="modelli.html">Torna alla pagina precedente</a>
+    <a class="bottone" href="notazione.html">Vai alla pagina successiva</a>
+  </div>
+
+</div>
+
+
+<footer>
+  <div class="footer-container">
+    <p>Contacts: <a href="mailto:mmandanici@gmail.com">mmandanici@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
