@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notazione ritmica e altro - Strudel</title>
+  <meta name="description" content="Strudel: allungamento e ripetizione, parti in parallelo, ritmi euclidei e randomizzazione.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../ritocchi.css">
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo"><a href="../index.html">Marcella Mandanici</a></div>
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../bio.html">Bio</a>
+      <a href="../DME.html">DME</a>
+      <a href="../ADMIs.html">ADMIs</a>
+      <a href="https://notouch.org/">Handscapes</a>
+
+      <div class="dropdown">
+        <a href="../coding.html" class="active">Coding</a>
+        <div class="dropdown-content">
+          <a href="intro.html">Introduzione a Strudel</a>
+          <a href="suonare_le_note.html">Suonare le note con Strudel</a>
+          <a href="effetti.html">Effetti e schemi ritmici</a>
+          <a href="come_funzionano.html">Come funzionano gli effetti?</a>
+          <a href="modelli.html">Modelli melodici</a>
+          <a href="scale.html">Scale, arpeggi e accordi in Strudel</a>
+          <a href="notazione.html">Notazione ritmica e altro ...</a>
+          <a href="riassunto.html">Riassunto</a>
+          <a href="forma.html">La forma musicale</a>
+          <a href="makey.html">Strudel e Makey Makey</a>
+        </div>
+      </div>
+
+      <a href="../publications.html">Publications</a>
+      <a href="../music.html">Music</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="../img/mm.png" alt="Hero image">
+</section>
+
+
+<div class="container">
+
+  <h1>Notazione ritmica e altro</h1>
+
+  <p>
+    In questa pagina completeremo le nostre conoscenze sulla notazione ritmica in Strudel
+    e aggiungeremo qualche altro elemento che può essere d'aiuto alla nostra creatività
+    come i ritmi Euclidei e la randomizzazione.
+  </p>
+
+  <hr class="pentagramma">
+
+
+  <!-- ===================== ALLUNGAMENTO E RIPETIZIONE ===================== -->
+  <h2>Allungamento e ripetizione</h2>
+
+  <p>
+    Utilizzando il simbolo <strong>"@"</strong> seguito da un numero si può decidere di
+    quanto prolungare un evento all'interno di una sequenza. Nel caso del primo esempio
+    l'ultimo sol ha valore doppio rispetto alle altre note della melodia. Il simbolo
+    <strong>"!"</strong> anch'esso seguito da un numero indica invece quante volte un
+    evento deve essere ripetuto (secondo esempio).
+  </p>
+
+  <div class="strudel-riga h-basss">
+    <iframe title="Allungamento con @" src="https://strudel.cc/#bm90ZSAoIltjIGMgZyBnIGEgYSBnQDJdLzEuNSIpCi5zKCJwaWFubyIpLmRlY2F5KCIxLjUiKQ%3D%3D"></iframe>
+    <iframe title="Ripetizione con !" src="https://strudel.cc/#bm90ZSAoIltjITIgZyEyIGEhMiBnQDJdLzEuNSIpCi5zKCJwaWFubyIpLmRlY2F5KCIxLjUiKQ%3D%3D"></iframe>
+  </div>
+
+
+  <!-- ===================== PARTI IN PARALLELO ===================== -->
+  <h2>Parti scritte in parallelo</h2>
+
+  <div class="strudel-riga col-40-60" style="--h: 850px">
+    <p>
+      Il codice qui accanto permette di eseguire più parti in parallelo attraverso l'uso
+      della notazione con l'accento grave inverso <strong>(backtick)</strong>, realizzabile
+      con la combinazione "option + 9" su Mac. Ogni parentesi quadra rappresenta un ciclo,
+      quindi una battuta in 4/4 BPM=120.
+    </p>
+    <iframe title="Parti in parallelo" src="https://strudel.cc/#Ly9AdGl0bGUgVHdpbmtsZQovLyBAYnkgbWFybWFuZGEKbm90ZSAoYDwKW2MhMiBnITJdClthITIgZ0AyXQpbZiEyIGUhMl0KW2QhMiBjQDJdCltnITIgZiEyXQpbZSEyIGRAMl0KW2chMiBmITJdCltbZSBmXSBbZyBlXSBkQDJdCltjITIgZyEyXQpbYSEyIGdAMl0KW2YhMiBlITJdCltkITIgY0AyXQosCltjQDIgZTJAMl0KW2YyQDIgZTJAMl0KW2QyQDIgYzJAMl0KW2YyIGcyIGMyQDJdCltlMiEyIGQyITJdCltjMiEyIGcyQDJdCltlMiEyIGQyITJdCltjMiEyIGcyQDJdCltjQDIgZTJAMl0KW2YyQDIgZTJAMl0KW2QyQDIgYzJAMl0KW2YyIGcyIGMyQDJdCj5gKQoucygicGlhbm8iKQouZGVjYXkoIjEuNSIp"></iframe>
+  </div>
+
+
+  <!-- ===================== RITMI EUCLIDEI ===================== -->
+  <h2>Ritmi Euclidei</h2>
+
+  <p>
+    Un ritmo euclideo distribuisce nel modo più possibile uniforme un certo numero di
+    eventi all'interno di una certa suddivisione. Si esprime tramite tre numeri: il primo
+    rappresenta il numero di eventi, che deve essere sempre inferiore al numero delle
+    suddivisioni. Il terzo numero rappresenta la posizione di partenza all'interno della
+    sequenza. I tre numeri sono indicati subito accanto al suono, racchiusi fra parentesi
+    tonde e separati da una virgola.
+  </p>
+
+  <div class="strudel-riga h-basss">
+    <iframe title="Ritmo euclideo (3, 8, 0)" src="https://strudel.cc/#cygiaHQgKDMsIDgsIDApIikKLl9waWFub3JvbGwgKHtsYWJlbDoxfSk%3D"></iframe>
+    <iframe title="Ritmo euclideo (5, 8, 0)" src="https://strudel.cc/#cygiaHQgKDUsIDgsIDApIikKLl9waWFub3JvbGwgKHtsYWJlbDoxfSk%3D"></iframe>
+  </div>
+
+  <p>
+    Se non significativo il terzo numero si può omettere. Questa notazione permette di
+    semplificare la scrittura di ritmi complessi come quelli nei due esempi qui sotto.
+  </p>
+
+  <div class="strudel-riga col-intera h-basss">
+    <iframe title="Ritmi euclidei in sequenza" src="https://strudel.cc/#bm90ZSgiYyAoNSwgOCkgZWIoMywgNSkgZyAoNCw3KSAiKQoucygicGlhbm8iKS5fcGlhbm9yb2xsICh7bGFiZWw6MX0p"></iframe>
+    <iframe title="Ritmi euclidei in parallelo" src="https://strudel.cc/#bm90ZSgiYyAoNSwgOCksIGViKDMsIDgpLCBnICg1LDgpICIpCi5zKCJwaWFubyIpLl9waWFub3JvbGwgKHtsYWJlbDoxfSk%3D"></iframe>
+  </div>
+
+
+  <!-- ===================== RANDOMIZZAZIONE ===================== -->
+  <h2>Randomizzazione</h2>
+
+  <p>
+    L'utilizzo di eventi prodotti casualmente può essere una risorsa interessante nella
+    composizione. Nel primo esempio qui sotto le note sono prodotte casualmente nel numero
+    di otto per ciclo ("segment") e nell'estensione di sette ottave a partire da C1. Le
+    funzioni "rand.range(n, n)" producono gli indici corrispondenti alle note disposte su
+    sette ottave. Nel secondo esempio alla funzione "decay" sono attribuiti valori scelti
+    casualmente dalla sequenza indicata tramite il carattere "|" interposto fra i vari
+    valori.
+  </p>
+
+  <div class="strudel-riga h-media">
+    <iframe title="Note casuali" src="https://strudel.cc/#bihyYW5kLnJhbmdlKDAsNzIpLnNlZ21lbnQoOCkpCi5zY2FsZSgiQzE6Y2hyb21hdGljIikKLnMoInBpYW5vIikKICAuZGVjYXkoIjEuNyIpCi5waWFub3JvbGwoe2xhYmVsczoxfSkK"></iframe>
+    <iframe title="Decay casuale" src="https://strudel.cc/#bihyYW5kLnJhbmdlKDAsODQpCi5zZWdtZW50KDgpKQouc2NhbGUoIkMxOmNocm9tYXRpYyIpCi5zKCJwaWFubyIpCi5kZWNheSgiMiB8IDEgfCAwLjUgfCAzIHwgMi41IikKLnBpYW5vcm9sbCh7bGFiZWxzOjF9KQo%3D"></iframe>
+  </div>
+
+  <p>
+    Un altro modo di scegliere casualmente fra una sequenza di eventi è l'utilizzo di "?".
+    Posto dopo la sequenza rimuove gli eventi al 50% delle probabilità (primo esempio).
+    Aggiungendo un numero da 0 a 1 dopo "?" si esprime la percentuale di possibilità che
+    gli eventi vengano rimossi (20% nel secondo esempio). Aggiungendo più eventi si possono
+    realizzare trame più complesse (terzo esempio).
+  </p>
+
+  <div class="strudel-riga col-3 h-basss">
+    <iframe title="Rimozione al 50%" src="https://strudel.cc/#bm90ZSgiW2NdKjg%2FIikKLl9waWFub3JvbGwoe2xhYmVsczoxfSkK"></iframe>
+    <iframe title="Rimozione al 20%" src="https://strudel.cc/#bm90ZSgiW2NdKjg%2FMC4yIikKLl9waWFub3JvbGwoe2xhYmVsczoxfSkK"></iframe>
+    <iframe title="Trame più complesse" src="https://strudel.cc/#bm90ZSgiW2MgZSBnXSo4PzAuNyIpCi5fcGlhbm9yb2xsKHtsYWJlbHM6MX0pCg%3D%3D"></iframe>
+  </div>
+
+  <p>
+    Nell'esempio qui sotto entrano in gioco due elementi casuali. Il primo è dato dalla
+    notazione "|" che separa le note (che quindi verranno scelte casualmente all'interno
+    della sequenza). Il secondo è dato dalla funzione "sometimesBy" che col 60% di
+    probabilità traspone le note un'ottava più in alto.
+  </p>
+
+  <div class="strudel-riga col-intera h-bassa">
+    <iframe title="Note casuali e sometimesBy" src="https://strudel.cc/#bm90ZSgiYyB8ZCB8ZXwgZiB8ZyIpCi5mYXN0KDgpCi5zKCJwaWFubyIpCi5zb21ldGltZXNCeSguNiwgYWRkKG5vdGUoMTIpKSkKLl9waWFub3JvbGwoe2xhYmVsczoxfSkK"></iframe>
+  </div>
+
+  <p>
+    Nel primo esempio la frequenza di taglio del filtro passabasso è scelta casualmente fra
+    i 200 e i 2000 Hz. Nel secondo esempio ci sono tre strumenti che suonano ognuno con un
+    ciclo di durata scelta casualmente, entro vari ambiti. Questo provoca un completo
+    sfasamento nell'esecuzione. L'aggiunta di "?" alle varie sequenze produce un notevole
+    diradamento degli eventi (terzo esempio).
+  </p>
+
+  <div class="strudel-riga col-intera h-bassa">
+    <iframe title="Filtro passabasso casuale" src="https://strudel.cc/#bm90ZSgiYSBjNCBkNCA8ZTQgYTQ%2BIikgCi5zKCJzYXd0b290aCIpCi5scGYgKHJhbmQucmFuZ2UoMjAwLCAyMDAwKSkKCiAK"></iframe>
+  </div>
+
+  <div class="strudel-riga" style="--h: 600px">
+    <iframe title="Tre strumenti con cicli casuali" src="https://strudel.cc/#JDogbm90ZSgiNjAgODkgNTMgNzEiKSAKLmNwbShyYW5kLnJhbmdlKDgwLCAxMjApKQoucygiZ21fdGlua2xlX2JlbGwiKQouZ2FpbigwLjMpCi5wYW4gKCIxIikKLmNvbG9yKCJtYWdlbnRhIikuX3BpYW5vcm9sbCgpCiQ6IG5vdGUoIjY0IDY3IDU1IDYwIikKLmNwbShyYW5kLnJhbmdlKDQwLCAxNTApKQoucygidmlicmFwaG9uZSIpCi5nYWluKDAuMikKLnBhbiAoIi41IikKLmNvbG9yKCJ5ZWxsb3ciKS5fcGlhbm9yb2xsKCkKJDogbm90ZSAoIjIwIDMwIDQwIikKLmNwbShyYW5kLnJhbmdlKDMwLCA1MCkpCi5zKCJ4eWxvcGhvbmVfbWVkaXVtX2ZmIikKLmdhaW4gKDAuNCkKLnBhbiAoIjAiKQouY29sb3IoIndoaXRlIikuX3BpYW5vcm9sbCgpCiAgIA%3D%3D"></iframe>
+    <iframe title="Tre strumenti con diradamento" src="https://strudel.cc/#JDogbm90ZSgiWzYwIDg5IDUzIDcxXT8iKSAKLmNwbShyYW5kLnJhbmdlKDgwLCAxMjApKQoucygiZ21fdGlua2xlX2JlbGwiKQouZ2FpbigwLjMpCi5wYW4gKCIxIikKLmNvbG9yKCJtYWdlbnRhIikuX3BpYW5vcm9sbCgpCiQ6IG5vdGUoIls2NCA2NyA1NSA2MF0%2FIikKLmNwbShyYW5kLnJhbmdlKDQwLCAxNTApKQoucygidmlicmFwaG9uZSIpCi5nYWluKDAuMikKLnBhbiAoIi41IikKLmNvbG9yKCJ5ZWxsb3ciKS5fcGlhbm9yb2xsKCkKJDogbm90ZSAoIlsyMCAzMCA0MF0%2FIikKLmNwbShyYW5kLnJhbmdlKDMwLCA1MCkpCi5zKCJ4eWxvcGhvbmVfbWVkaXVtX2ZmIikKLmdhaW4gKDAuNCkKLnBhbiAoIjAiKQouY29sb3IoIndoaXRlIikuX3BpYW5vcm9sbCgpCiAgIA%3D%3D"></iframe>
+  </div>
+
+  <hr class="pentagramma">
+
+  <div class="bottoni">
+    <a class="bottone" href="scale.html">Torna alla pagina precedente</a>
+    <a class="bottone" href="riassunto.html">Vai alla pagina successiva</a>
+  </div>
+
+</div>
+
+
+<footer>
+  <div class="footer-container">
+    <p>Contacts: <a href="mailto:mmandanici@gmail.com">mmandanici@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
