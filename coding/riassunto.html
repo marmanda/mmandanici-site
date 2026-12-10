@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riassunto - Strudel</title>
+  <meta name="description" content="Riassunto di tutte le funzioni e i segni convenzionali di Strudel utilizzati nelle lezioni.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../ritocchi.css">
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo"><a href="../index.html">Marcella Mandanici</a></div>
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../bio.html">Bio</a>
+      <a href="../DME.html">DME</a>
+      <a href="../ADMIs.html">ADMIs</a>
+      <a href="https://notouch.org/">Handscapes</a>
+
+      <div class="dropdown">
+        <a href="../coding.html" class="active">Coding</a>
+        <div class="dropdown-content">
+          <a href="intro.html">Introduzione a Strudel</a>
+          <a href="suonare_le_note.html">Suonare le note con Strudel</a>
+          <a href="effetti.html">Effetti e schemi ritmici</a>
+          <a href="come_funzionano.html">Come funzionano gli effetti?</a>
+          <a href="modelli.html">Modelli melodici</a>
+          <a href="scale.html">Scale, arpeggi e accordi in Strudel</a>
+          <a href="notazione.html">Notazione ritmica e altro ...</a>
+          <a href="riassunto.html">Riassunto</a>
+          <a href="forma.html">La forma musicale</a>
+          <a href="makey.html">Strudel e Makey Makey</a>
+        </div>
+      </div>
+
+      <a href="../publications.html">Publications</a>
+      <a href="../music.html">Music</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="../img/mm.png" alt="Hero image">
+</section>
+
+
+<div class="container">
+
+  <h1>Riassunto</h1>
+
+  <p>
+    In questa pagina facciamo un riassunto di tutte le funzioni e segni convenzionali
+    (simboli grafici) utilizzati finora.
+  </p>
+
+  <hr class="pentagramma">
+
+  <div style="overflow-x: auto;">
+  <table class="tool-table">
+    <thead>
+      <tr>
+        <th>Categoria</th>
+        <th>Codice</th>
+        <th>Funzione</th>
+      </tr>
+    </thead>
+    <tbody>
+
+      <!-- RITMO -->
+      <tr>
+        <th scope="row" rowspan="8">RITMO</th>
+        <td><code>"......."</code></td>
+        <td>ciclo</td>
+      </tr>
+      <tr>
+        <td><code>"&lt; ....&gt;"</code></td>
+        <td>attribuisce ad ogni evento la durata di un ciclo</td>
+      </tr>
+      <tr>
+        <td><code>[...]</code></td>
+        <td>sottosequenza</td>
+      </tr>
+      <tr>
+        <td><code>"[.....]" *n</code></td>
+        <td>velocizza l'esecuzione</td>
+      </tr>
+      <tr>
+        <td><code>"[....]"/n</code></td>
+        <td>rallenta l'esecuzione</td>
+      </tr>
+      <tr>
+        <td><code>@n</code></td>
+        <td>seguito da un numero decide di quanto va allungato un evento</td>
+      </tr>
+      <tr>
+        <td><code>!n</code></td>
+        <td>seguito da un numero decide quante volte l'evento va ripetuto</td>
+      </tr>
+      <tr>
+        <td><code>(n, n, n)</code></td>
+        <td>ritmo euclideo</td>
+      </tr>
+
+      <!-- NOTE -->
+      <tr>
+        <th scope="row" rowspan="2">NOTE</th>
+        <td><code>note (".....")</code></td>
+        <td>definisce le note da suonare</td>
+      </tr>
+      <tr>
+        <td><code>n("......").scale ("X:mod")</code></td>
+        <td>esegue le note tratte da una scala. X è la fondamentale, "mod" indica il tipo di scala</td>
+      </tr>
+
+      <!-- POLIFONIA -->
+      <tr>
+        <th scope="row" rowspan="3">POLIFONIA</th>
+        <td><code>,</code></td>
+        <td>sovrapposizione</td>
+      </tr>
+      <tr>
+        <td><code>$: ................<br>$: ................</code></td>
+        <td>sovrappone parti assegnate a diversi strumenti</td>
+      </tr>
+      <tr>
+        <td><code>note (`&lt;....... , ...... &gt;`)</code></td>
+        <td>esecuzione di più parti in parallelo</td>
+      </tr>
+
+      <!-- MODELLI MELODICI -->
+      <tr>
+        <th scope="row" rowspan="5">MODELLI MELODICI</th>
+        <td><code>(" .....[.....]*2.....")</code></td>
+        <td>posto accanto a una sottosequenza il moltiplicatore ripete la sottosequenza</td>
+      </tr>
+      <tr>
+        <td><code>(" .....[.....]/2.....")<br>(" ....&lt;...&gt;...")</code></td>
+        <td>posto accanto a una sottosequenza il divisore alterna la lettura della sottosequenza. Analogo risultato si ottiene con la seconda notazione</td>
+      </tr>
+      <tr>
+        <td><code>"...". off (tempo, add (...)) .n()</code></td>
+        <td>aggiunge progressivamente l'intervallo indicato nel tempo indicato</td>
+      </tr>
+      <tr>
+        <td><code>n ("....").chord ("..."). voicing ()</code></td>
+        <td>esegue un arpeggio dell'accordo indicato</td>
+      </tr>
+      <tr>
+        <td><code>transpose ("........")</code></td>
+        <td>trasporta una data sequenza secondo gli intervalli indicati</td>
+      </tr>
+
+      <!-- EFFETTI -->
+      <tr>
+        <th scope="row" rowspan="7">EFFETTI</th>
+        <td><code>lpf ("...")</code></td>
+        <td>applica un filtro passabasso con frequenza di taglio indicata nell'argomento</td>
+      </tr>
+      <tr>
+        <td><code>vowel ("...")</code></td>
+        <td>applica la formante relativa alla vocale indicata nell'argomento</td>
+      </tr>
+      <tr>
+        <td><code>gain ("...")</code></td>
+        <td>definisce l'ampiezza del suono in un intervallo da 0 a 1</td>
+      </tr>
+      <tr>
+        <td><code>delay ("...")</code></td>
+        <td>definisce il livello delle varie ripetizioni del suono in un intervallo da 0 a 1</td>
+      </tr>
+      <tr>
+        <td><code>room ("...")</code></td>
+        <td>definisce il livello del riverbero in un intervallo da 0 a 1</td>
+      </tr>
+      <tr>
+        <td><code>decay ("....")</code></td>
+        <td>indica il tempo di decadimento del suono in secondi</td>
+      </tr>
+      <tr>
+        <td><code>clip ("...")</code></td>
+        <td>moltiplica la durata delle note per un dato numero</td>
+      </tr>
+
+      <!-- SUONI -->
+      <tr>
+        <th scope="row" rowspan="2">SUONI</th>
+        <td><code>bank ("...")</code></td>
+        <td>definisce il sintetizzatore o batteria elettronica in uso</td>
+      </tr>
+      <tr>
+        <td><code>sound (o s) ("...")</code></td>
+        <td>definisce il timbro dei suoni</td>
+      </tr>
+
+      <!-- VISUALIZZAZIONE -->
+      <tr>
+        <th scope="row" rowspan="4">VISUALIZZAZIONE</th>
+        <td><code>punchcard ()</code> (o <code>pianoroll ()</code>)</td>
+        <td>visualizza pianoroll in tutta la finestra</td>
+      </tr>
+      <tr>
+        <td><code>_punchcard ()</code> (o <code>_pianoroll ()</code>)</td>
+        <td>visualizza pianoroll sotto il codice</td>
+      </tr>
+      <tr>
+        <td><code>_pianoroll ({ labels: 1 })</code></td>
+        <td>visualizza il pianoroll più i nomi degli eventi</td>
+      </tr>
+      <tr>
+        <td><code>color ("...").pianoroll ()</code></td>
+        <td>attribuisce un colore agli eventi</td>
+      </tr>
+
+      <!-- RANDOMIZZAZIONE -->
+      <tr>
+        <th scope="row" rowspan="4">RANDOMIZZAZIONE</th>
+        <td><code>rand.range (n, n)</code></td>
+        <td>produce numeri randomici all'interno della fascia indicata</td>
+      </tr>
+      <tr>
+        <td><code>"?"</code> oppure <code>"?n"</code></td>
+        <td>rimuove casualmente gli eventi di una sequenza al 50% oppure secondo una percentuale indicata con un numero da 0 a 1</td>
+      </tr>
+      <tr>
+        <td><code>... | ... | ....</code></td>
+        <td>sceglie a caso fra la sequenza di valori separati dal segno</td>
+      </tr>
+      <tr>
+        <td><code>sometimesBy (....)</code></td>
+        <td>esegue una data operazione con indice di probabilità indicato da 0 a 1</td>
+      </tr>
+
+    </tbody>
+  </table>
+  </div>
+
+  <hr class="pentagramma">
+
+  <div class="bottoni">
+    <a class="bottone" href="notazione.html">Torna alla pagina precedente</a>
+    <a class="bottone" href="forma.html">Vai alla prossima pagina</a>
+  </div>
+
+</div>
+
+
+<footer>
+  <div class="footer-container">
+    <p>Contacts: <a href="mailto:mmandanici@gmail.com">mmandanici@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

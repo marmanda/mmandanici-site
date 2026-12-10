@@ -65,7 +65,7 @@ h3 { font-size: 1rem; }
 p {
     font-size: 0.875rem;
     color: var(--inchiostro);
-    max-width: 75ch;
+    max-width: 120ch;
 }
 
 .container a {
@@ -549,25 +549,18 @@ h2[id] {
 }
 
 @media (max-width: 768px) {
-    .strumento {
-        grid-template-columns: 1fr;
+    .container .strudel-riga,
+    .container .strudel-riga.col-30-70,
+    .container .strudel-riga.col-40-60,
+    .container .strudel-riga.col-60-40,
+    .container .strudel-riga.col-intera,
+    .container .strudel-riga.col-3,
+    {
+        grid-template-columns: minmax(0, 1fr) !important;
         gap: 14px;
     }
 }
 
-/* tre schede affiancate su schermi larghi */
-.tre-colonne {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 32px;
-}
-
-/* una sola colonna su schermi stretti */
-@media (max-width: 768px) {
-    .tre-colonne {
-        grid-template-columns: 1fr;
-    }
-}
 /* ===== Esempi Strudel: testo + codice ===== */
 
 .container .strudel-riga {
@@ -597,6 +590,13 @@ h2[id] {
     border: 1px solid var(--linea);
 }
 
+/* immagini dentro le righe (pagine di spiegazione, senza iframe) */
+.container .strudel-riga img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 /* altezze */
 .h-basss { --h: 140px; }
 .h-bassa { --h: 180px; }
@@ -609,8 +609,48 @@ h2[id] {
     padding-top: 24px;
 }
 
-/* mobile: una colonna sola (deve stare DOPO le regole delle colonne) */
+
+/* ===== Riga testo + immagini, sulla stessa riga ===== */
+
+.container .riga-img {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.container .riga-img > p {
+    flex: 2 1 0;
+    min-width: 0;
+    margin: 0;
+    max-width: none;
+}
+
+.container .riga-img > img {
+    flex: 1 1 0;
+    min-width: 0;
+    height: auto;
+    display: block;
+}
+
+/* variante: immagine più grande */
+.container .riga-img.img-grande > img {
+    flex: 3 1 0;
+}
+
+/* variante: immagini tutte alla stessa altezza (la larghezza segue le proporzioni) */
+.container .riga-img.img-pari > img {
+    flex: none;
+    width: auto;
+    height: var(--hi, 500px);
+}
+
+
+/* ===== MOBILE: tutte le regole di questa sezione, in un solo blocco ===== */
+
 @media (max-width: 768px) {
+
+    /* righe Strudel: una colonna sola */
     .container .strudel-riga,
     .container .strudel-riga.col-30-70,
     .container .strudel-riga.col-40-60,
@@ -620,8 +660,19 @@ h2[id] {
         grid-template-columns: minmax(0, 1fr) !important;
         gap: 14px;
     }
-}
 
-p {
-    max-width: 120ch;   /* più largo; oppure "none" per nessun limite */
+    /* righe testo + immagini: testo sopra, immagini sotto */
+    .container .riga-img {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .container .riga-img > p,
+    .container .riga-img > img,
+    .container .riga-img.img-grande > img,
+    .container .riga-img.img-pari > img {
+        flex: none;
+        width: 100%;
+        height: auto;
+    }
 }

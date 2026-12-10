@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La forma musicale - Strudel</title>
+  <meta name="description" content="Strudel: le funzioni seq, cat, timeCat, stack e arrange per costruire una forma musicale.">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../ritocchi.css">
+</head>
+
+<body>
+
+<header>
+  <div class="header-container">
+    <div class="logo"><a href="../index.html">Marcella Mandanici</a></div>
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../bio.html">Bio</a>
+      <a href="../DME.html">DME</a>
+      <a href="../ADMIs.html">ADMIs</a>
+      <a href="https://notouch.org/">Handscapes</a>
+
+      <div class="dropdown">
+        <a href="../coding.html" class="active">Coding</a>
+        <div class="dropdown-content">
+          <a href="intro.html">Introduzione a Strudel</a>
+          <a href="suonare_le_note.html">Suonare le note con Strudel</a>
+          <a href="effetti.html">Effetti e schemi ritmici</a>
+          <a href="come_funzionano.html">Come funzionano gli effetti?</a>
+          <a href="modelli.html">Modelli melodici</a>
+          <a href="scale.html">Scale, arpeggi e accordi in Strudel</a>
+          <a href="notazione.html">Notazione ritmica e altro ...</a>
+          <a href="riassunto.html">Riassunto</a>
+          <a href="forma.html">La forma musicale</a>
+          <a href="makey.html">Strudel e Makey Makey</a>
+        </div>
+      </div>
+
+      <a href="../publications.html">Publications</a>
+      <a href="../music.html">Music</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="../img/mm.png" alt="Hero image">
+</section>
+
+
+<div class="container">
+
+  <h1>La forma musicale</h1>
+
+  <p>
+    Finora abbiamo utilizzato i cicli programmando all'interno un solo tipo di evento.
+    Ad esempio o solo suoni percussivi ("sound"), o note singole ("note"), o scale e
+    arpeggi ("scale"). Ora invece mostreremo come sia possibile inserire all'interno di
+    uno stesso ciclo eventi di natura diversa, o anche come sia possibile concatenare fra
+    di loro diversi cicli, creando così una forma musicale.
+  </p>
+
+  <hr class="pentagramma">
+
+
+  <!-- ===================== SEQ, CAT, TIMECAT ===================== -->
+  <h2>Eventi diversi nello stesso ciclo</h2>
+
+  <div class="strudel-riga col-40-60 h-bassa">
+    <p>
+      Nella notazione qui accanto usiamo la funzione "seq". Separando i cicli con una
+      virgola, essi vengono compressi all'interno di un ciclo unico.
+    </p>
+    <iframe title="Funzione seq" src="https://strudel.cc/#CiQ6IHNlcSggc291bmQoImJkKjQiKSwKICAgICAgICBub3RlICgiIFtjLCBlXSBmIikuc291bmQgKCJwaWFubyIpLAogICAgICAgIG4oIjAgMiA0IikgLnNjYWxlKCJDOm1ham9yIikKICAgICAgICAp"></iframe>
+  </div>
+
+  <div class="strudel-riga col-40-60 h-bassa">
+    <p>
+      Se invece si desidera eseguire i cicli uno dopo l'altro si può usare la funzione
+      "cat".
+    </p>
+    <iframe title="Funzione cat" src="https://strudel.cc/#CiQ6IGNhdCggc291bmQoImJkKjQiKSwKICAgICAgICBub3RlICgiIFtjLCBlXSBmIikuc291bmQgKCJwaWFubyIpLAogICAgICAgIG4oIjAgMiA0IikgLnNjYWxlKCJDOm1ham9yIikKICAgICAgICAp"></iframe>
+  </div>
+
+  <div class="strudel-riga col-40-60 h-media">
+    <p>
+      Una variante di "cat" è "timeCat" che cambia la velocità del ciclo in base ad un
+      numero indicato prima del ciclo stesso, come si può vedere nella notazione accanto.
+      Se i numeri sono tutti uguali i cicli hanno la stessa durata, se invece variano,
+      hanno una durata proporzionale ai numeri.
+    </p>
+    <iframe title="Funzione timeCat" src="https://strudel.cc/#CiQ6IHRpbWVDYXQoIAogICAgICAgICAgICBbMiwgc291bmQoImJkKjQiKV0sCiAgICAgICAgICAgIFsxLCBub3RlICgiIFtjLCBlXSBmIikuc291bmQgKCJwaWFubyIpXSwKICAgICAgICAgICAgWzQsIG4oIjAgMiA0IikgLnNjYWxlKCJDOm1ham9yIildCiAgICAgICAgKQ%3D%3D"></iframe>
+  </div>
+
+
+  <!-- ===================== FORMA ===================== -->
+  <h2>Costruire la forma</h2>
+
+  <p>
+    Strudel si basa sulla ripetizione infinita di un ciclo che può essere modificato dal
+    vivo attraverso l'aggiunta di trattamenti del suono in tempo reale. La forma musicale
+    intesa in senso tradizionale invece prevede la combinazione di diversi elementi
+    (cicli) in sequenza temporale, con un inizio e una fine. Per questo motivo
+    l'organizzazione formale richiede una programmazione un po' più complessa, come
+    quella riportata qui sotto. Il codice è suddiviso in tre blocchi:</p>
+
+  <ol>
+    <li>
+      <strong>Definizione delle parti</strong> ("let"): si usano le funzioni già note da
+      sole o anche già predisposte in sequenza usando "cat". Nell'esempio qui sotto
+      abbiamo "percussions", "arp" e "bass".
+    </li>
+    <li>
+      <strong>Definizione delle sezioni</strong> ("let" ... = "stack" ...): usando la
+      sintassi <code>let &lt;nome della sezione&gt; = stack (&lt;nomi delle parti
+      separati da virgola&gt;)</code> si definiscono i contenuti delle varie sezioni.
+    </li>
+    <li>
+      <strong>Definizione della sequenza</strong> ("arrange"): a questo punto non resta
+      che definire la forma della composizione combinando fra loro le varie sezioni e
+      definendo la loro durata in cicli. La sintassi è
+      <code>arrange ([&lt;numero dei cicli&gt;, &lt;nome della sezione&gt;],
+      [&lt;altra sezione&gt;], ...)</code>.
+    </li>
+  </ol>
+
+  <div class="strudel-riga col-intera" style="--h: 700px">
+    <iframe title="Forma musicale con arrange" src="https://strudel.cc/#Ci8vZGVmaW5pc2NvIGxlIHBhcnRpIGNoZSB2b2dsaW8gdXNhcmUKbGV0IHBlcmN1c3Npb25zID0gCnMoImJkIGhoIGNwIGhoIikuZ2FpbigiMC40IikKICAgCmxldCBhcnAgPQpub3RlICgiYTQgYzUgZTUgZDUiKS5zb3VuZCgiZ21fZ2xvY2tlbnNwaWVsIikKCmxldCBiYXNzID0gbm90ZSAoImEyQDMgZzIiKS5zb3VuZCAoImdtX2Jhc3Nvb24iKQoKLy9kZWZpbmlzY28gbGUgdmFyaWUgc2V6aW9uaSBjb21iaW5hbmRvIAovL2xlIHZhcmllIHBhcnRpIGZyYSBsb3JvCmxldCBzMSA9IHN0YWNrIChwZXJjdXNzaW9ucyk7CmxldCBzMiA9IHN0YWNrIChwZXJjdXNzaW9ucywgYmFzcyk7CmxldCBzMyA9IHN0YWNrIChwZXJjdXNzaW9ucywgYXJwLCBiYXNzKTsKCi8vZGVmaW5pc2NvIGxhIHNlcXVlbnphIGRlbGxlIHNlemlvbmkgZSAKLy9sYSBsb3JvIGR1cmF0YSBpbiBjaWNsaQphcnJhbmdlICgKICBbMiwgczFdLAogIFs0LCBzMl0sCiAgWzIsIHMzXQop"></iframe>
+  </div>
+
+  <hr class="pentagramma">
+
+  <div class="bottoni">
+    <a class="bottone" href="riassunto.html">Torna alla pagina precedente</a>
+    <a class="bottone" href="makey.html">Vai alla prossima pagina</a>
+  </div>
+
+</div>
+
+
+<footer>
+  <div class="footer-container">
+    <p>Contacts: <a href="mailto:mmandanici@gmail.com">mmandanici@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

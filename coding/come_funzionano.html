@@ -1,11 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="it">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Suonare le note con Strudel</title>
-  <meta name="description" content="Imparare a suonare note, accordi e sequenze melodiche con Strudel.">
+  <title>Come funzionano gli effetti? - Strudel</title>
+  <meta name="description" content="Strudel: come funzionano filtro passabasso, formanti, guadagno, ritardo e riverbero.">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../ritocchi.css">
 </head>
@@ -15,7 +16,6 @@
 <header>
   <div class="header-container">
     <div class="logo"><a href="../index.html">Marcella Mandanici</a></div>
-
     <nav class="nav">
       <a href="../index.html">Home</a>
       <a href="../bio.html">Bio</a>
@@ -49,95 +49,139 @@
   <img src="../img/mm.png" alt="Hero image">
 </section>
 
+
 <div class="container">
-<h1>Come funzionano gli effetti?</h1>
 
-<p>
-Nella guida precedente abbiamo applicato alcuni effetti ai suoni modificandone
-notevolmente il timbro. In questa pagina cerchiamo di capire più da vicino
-come operano le funzioni utilizzate.
-</p>
+    <h1>Come funzionano gli effetti?</h1>
 
-<hr class="pentagramma">
+  <p>
+    Nella guida precedente abbiamo applicato alcuni effetti ai suoni modificandone
+    notevolmente il timbro. Qui cerchiamo di capire un po' più da vicino come operano
+    esattamente le funzioni utilizzate.
+  </p>
 
-<h2>Filtro passabasso</h2>
+  <hr class="pentagramma">
 
-<div class="strudel-riga col-60-40">
 
-  <div>
+  <!-- ===================== FILTRO PASSABASSO ===================== -->
+  <h2>Filtro passabasso</h2>
 
+  <div class="riga-img img-pari" style="--hi: 450px">
     <p>
-      Il filtro passabasso (<strong>"lpf"</strong>) elimina dal suono
-      tutte le frequenze superiori a una certa
-      soglia. Le immagini qui accanto sono due
-      sonogrammi di quattro suoni di piatto i cui
-      impulsi sono chiaramente riconoscibili
-      dall'intensità del colore. Come si può
-      vedere i suoni sono formati da varie
-      frequenze rappresentate dalle numerose righe
-      colorate sovrapposte. Ancora una volta
-      l'intensità del colore ci dice che la
-      frequenza fondamentale di questi suoni si
-      attesta intorno ai 500 Hz (0.5k nel
-      grafico). Però al di sopra di questa
-      frequenza ce ne sono molte altre di minore
-      intensità, con una certa energia fra i 4250
-      e i 4700 Hz circa.
+      Il filtro passabasso (<strong>"lpf"</strong>) elimina dal suono tutte le frequenze
+      superiori a una certa soglia. Le immagini qui accanto sono due sonogrammi di quattro
+      suoni di piatto i cui impulsi sono chiaramente riconoscibili dall'intensità del colore.
+      Come si può vedere i suoni sono formati da varie frequenze rappresentate dalle numerose
+      righe colorate sovrapposte. Ancora una volta l'intensità del colore ci dice che la
+      frequenza fondamentale di questi suoni si attesta intorno ai 500 Hz (0.5k nel grafico).
+      Però al di sopra di questa frequenza ce ne sono molte altre di minore intensità, con
+      una certa energia fra i 4250 e i 4700 Hz circa. Questo è chiamato lo spettro del suono,
+      ed è qui che agisce il filtro. Nel sonogramma di sinistra è rappresentato il suono senza
+      filtro. Nel sonogramma di destra invece possiamo osservare l'effetto del filtro.
+      Ricordiamo che per applicare il filtro abbiamo usato la funzione "lpf" accompagnata da
+      una serie di numeri che abbiamo chiamato argomenti. Nel caso del filtro passabasso
+      l'argomento indica la frequenza al di sopra della quale le componenti sono attenuate,
+      detta anche frequenza di taglio. Ricordiamo che gli argomenti del filtro erano in
+      sequenza 2000, 1000, 500, 200. Nel sonogramma di destra si possono vedere i risultati
+      osservando come il primo colpo di piatto sia molto meno ricco in frequenze rispetto al
+      piatto originale. Man mano che la frequenza di taglio si abbassa lo spettro si riduce
+      sempre più, creando un effetto di forte attenuazione del suono stesso.
     </p>
-
-    <p>
-      Questo è chiamato lo spettro del suono, ed è qui che agisce il
-      filtro. Nel sonogramma di sinistra è
-      rappresentato il sonogramma del suono senza
-      filtro. Nel sonogramma di destra invece
-      possiamo osservare l'effetto del filtro.
-    </p>
-
-    <p>
-      Ricordiamo che per applicare il filtro
-      abbiamo usato la funzione <strong>"lpf"</strong> accompagnata
-      da una serie di numeri che abbiamo chiamato
-      argomenti. Nel caso del filtro passabasso
-      l'argomento indica la frequenza al di sopra
-      della quale le componenti sono attenuate,
-      detta anche frequenza di taglio.
-    </p>
-
-    <p>
-      Ricordiamo che gli argomenti del filtro erano in
-      sequenza 2000, 1000, 500, 200. Nel
-      sonogramma di destra si possono vedere i
-      risultati osservando come il primo colpo di
-      piatto sia molto meno ricco in frequenze
-      rispetto al piatto originale. Man mano la
-      frequenza di taglio si abbassa lo spettro si
-      riduce sempre più, creando un effetto di
-      forte attenuazione del suono stesso.
-    </p>
-
+    <img src="../img/lpf-originale.png"
+         alt="Sonogramma di quattro suoni di piatto senza filtro">
+    <img src="../img/lpf-filtrato.png"
+         alt="Sonogramma degli stessi suoni con filtro passabasso">
   </div>
 
-  <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; max-width:100px;
-    margin:0 auto; align-items:start;">
 
-    <img src="../img/lpf-originale.png"
-         alt="Sonogramma originale">
+  <!-- ===================== FORMANTI ===================== -->
+  <h2>Formanti</h2>
 
-    <img src="../img/lpf-filtrato.png"
-         alt="Sonogramma filtrato">
+  <div class="riga-img img-pari" style="--hi: 260px">
+    <p>
+      L'effetto attivato dalla funzione <strong>"vowel"</strong> (vocale) riproduce le
+      modalità di emissione delle vocali applicandole ai suoni. Ogni vocale è contraddistinta
+      dalle formanti, che sono frequenze di risonanza dovute alla conformazione del tratto
+      vocale. I tre sonogrammi qui accanto riproducono tre note eseguite utilizzando la forma
+      d'onda "dente di sega" (sawtooth). Nel primo sonogramma non è stata applicata alcuna
+      trasformazione. Nel secondo sono state applicate le formanti della lettera "a" e nel
+      terzo quelle della lettera "e". Le formanti della "a" hanno dei picchi di risonanza
+      nella regione intorno ai 700 e 1200 Hz, mentre quelli della "e" intorno ai 500-600 e
+      1800 Hz. Ciò causa le alterazioni timbriche che sono udibili nell'esempio riportato
+      alla pagina precedente.
+    </p>
+    <img src="https://mmandanici.it/wp-content/uploads/2025/10/saw.png"
+         alt="Sonogramma di tre note con onda a dente di sega, senza formanti">
+    <img src="https://mmandanici.it/wp-content/uploads/2025/10/saw_a.png"
+         alt="Sonogramma con le formanti della vocale a">
+    <img src="https://mmandanici.it/wp-content/uploads/2025/10/saw_e.png"
+         alt="Sonogramma con le formanti della vocale e">
+  </div>
 
+  <!-- ===================== GUADAGNO ===================== -->
+  <h2>Guadagno</h2>
+
+  <p>
+    La funzione <strong>"gain"</strong> (guadagno) serve ad aumentare o diminuire l'ampiezza
+    del suono che ne determina l'intensità. Il guadagno si esprime in valori che vanno da 0
+    a 1. Nelle due immagini qui sotto è rappresentata una sinusoide con un guadagno di 0.124
+    e di 0.9. Come si vede l'ampiezza del segnale varia considerevolmente.
+  </p>
+
+  <div class="strudel-riga">
+    <img src="../img/gain0.1.png"
+         alt="Sinusoide con guadagno 0.124">
+    <img src="../img/gain0.9.png"
+         alt="Sinusoide con guadagno 0.9">
+  </div>
+
+
+  <!-- ===================== RITARDO ===================== -->
+  <h2>Ritardo</h2>
+
+  <div class="strudel-riga col-40-60">
+    <p>
+      La funzione <strong>"delay"</strong> (ritardo) simula l'effetto di eco che si verifica
+      quando le onde sonore incontrano un ostacolo e rimbalzano all'indietro rispetto al
+      punto di emissione. In Strudel il primo argomento della funzione si riferisce
+      all'ampiezza del segnale che viene ripetuto ad ogni rimbalzo. Un argomento "0.5"
+      significa che il segnale perde il 50% della sua intensità ad ogni rimbalzo (secondo
+      impulso in figura). Un argomento "0.1" significa che ogni volta il segnale perde il
+      90% dell'intensità (quarto impulso in figura). La sequenza rappresentata qui accanto
+      è "0.9, 0.5, 0.3, 0.1".
+    </p>
+    <img src="https://mmandanici.it/wp-content/uploads/2025/10/Screenshot-2025-10-14-alle-16.49.25.png"
+         alt="Impulsi del ritardo con argomenti 0.9, 0.5, 0.3, 0.1">
+  </div>
+
+
+  <!-- ===================== RIVERBERO ===================== -->
+  <h2>Riverbero</h2>
+
+  <div class="strudel-riga col-40-60">
+    <p>
+      La funzione <strong>"room"</strong> (stanza) riproduce l'effetto del riverbero,
+      fondamentale per arricchire il suono di tutte quelle riflessioni che avrebbe se fosse
+      generato in un ambiente reale, sia esso uno spazio chiuso o aperto. L'immagine
+      riprodotta qui accanto (tratta dal sito di
+      <a href="https://www.maurograziani.org/">Mauro Graziani</a>) illustra cosa avviene di
+      un suono quando, viaggiando nello spazio, incontra vari ostacoli come pareti, mobili,
+      o barriere naturali. La complessità dell'evento richiede la definizione di vari
+      parametri. Tuttavia la funzione <strong>"room"</strong> semplifica di molto
+      limitandosi alla definizione del livello del riverbero, quantificabile da 0 a 1.
+    </p>
+    <img src="https://mmandanici.it/wp-content/uploads/2025/10/riverbero-grafico-2.jpg"
+         alt="Schema delle riflessioni di un suono in un ambiente">
+  </div>
+
+  <hr class="pentagramma">
+
+  <div class="bottoni">
+    <a class="bottone" href="effetti.html">Torna alla pagina precedente</a>
+    <a class="bottone" href="modelli.html">Vai alla prossima pagina</a>
   </div>
 
 </div>
-
-
-
-
-
-
-
-
-
 
 
 <footer>
