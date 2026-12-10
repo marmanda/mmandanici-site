@@ -645,6 +645,27 @@ h2[id] {
     height: var(--hi, 500px);
 }
 
+/* ===== Pagina Publications: elenchi ===== */
+
+.pubblicazioni {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.pubblicazioni li {
+    max-width: 120ch;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--linea);
+}
+
+.pubblicazioni li:first-child {
+    padding-top: 0;
+}
+
+.pubblicazioni li:last-child {
+    border-bottom: none;
+}
 
 /* ===== MOBILE: tutte le regole di questa sezione, in un solo blocco ===== */
 
