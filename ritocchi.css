@@ -697,3 +697,16 @@ h2[id] {
         height: auto;
     }
 }
+/* Allinea intestazione e immagine alla larghezza dei contenuti */
+.header-container {
+    max-width: 1000px;
+    padding: 0 20px 10px;
+}
+
+.hero {
+    padding: 0 20px;
+}
+
+.hero img {
+    width: 960px;
+}
