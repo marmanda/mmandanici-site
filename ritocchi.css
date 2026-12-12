@@ -710,3 +710,7 @@ h2[id] {
 .hero img {
     width: 960px;
 }
+header::after {
+    max-width: 960px;
+    margin: 6px auto 0;
+}
