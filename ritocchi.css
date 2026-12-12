@@ -34,6 +34,7 @@
     --accento:    #1d5c63;   /* link, voce attiva, bottone */
     --linea:      #cfd3d5;   /* linee, pentagramma, bordi */
     --tenue:      #d7e8e8;   /* sfondi leggeri */
+    --sfondo:     #d1d3d3;   /* sfondi pagine */
 }
 
 
@@ -46,7 +47,7 @@ body {
     font-size: 0.875rem;
     line-height: 1.6;
     color: var(--inchiostro);
-    background-color: #ffffff;
+    background-color: --sfondo;
 }
 
 h1,
@@ -104,7 +105,7 @@ hr.pentagramma {
 ===================================================================== */
 
 header {
-    background: #ffffff;
+    background: --sfondo;
     border-bottom: none;
     padding-bottom: 0;
 }
