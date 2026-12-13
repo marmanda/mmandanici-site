@@ -717,3 +717,15 @@ header::after {
     max-width: 960px;
     margin: 6px auto 0;
 }
+/* Anteprime video (sostituiscono gli iframe) */
+.container .strudel-riga a > img {
+    width: 100%;
+    height: var(--h, 300px);
+    object-fit: cover;
+    border: 1px solid var(--linea);
+}
+.nota-video {
+    margin-top: 6px;
+    font-size: 0.75rem;
+    color: var(--secondario);
+}
