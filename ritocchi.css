@@ -85,12 +85,12 @@
 ===================================================================== */
 
 :root {
-    --inchiostro: #25282b;   /* testo e titoli */
-    --secondario: #5d6469;   /* menu, piè di pagina */
-    --accento:    #1d5c63;   /* link, voce attiva, bottone */
-    --linea:      #cfd3d5;   /* linee, pentagramma, bordi */
-    --tenue:      #eeeff5;   /* sfondi leggeri */
-    --sfondo:     #e9dee0;   /* sfondi pagine */
+  --inchiostro: #eceff3;
+--secondario: #b4bfcb;
+--accento:    #8fc7ff;
+--linea:      #4a5766;
+--tenue:      #2b3643;
+--sfondo:     #1f2833;
 }
 
 
@@ -784,4 +784,38 @@ header::after {
     margin-top: 6px;
     font-size: 0.75rem;
     color: var(--secondario);
+}
+
+.dropdown-content { background: var(--sfondo); }
+.dropdown-content a:hover { background-color: var(--tenue); }
+.tool-table th { background-color: var(--tenue); }
+.tool-table th,
+.tool-table td { border-bottom-color: var(--linea); }
+.tool-table { border-color: var(--secondario); }
+
+/* Link del piè di pagina */
+footer a {
+    color: var(--accento);
+    text-underline-offset: 3px;
+}
+
+footer a:visited {
+    color: var(--accento);
+}
+
+footer a:hover {
+    color: var(--inchiostro);
+}
+
+footer a:focus-visible {
+    outline: 2px solid var(--accento);
+    outline-offset: 2px;
+}
+
+.footer-privacy a {
+    color: var(--secondario);
+}
+
+.footer-privacy a:hover {
+    color: var(--inchiostro);
 }
